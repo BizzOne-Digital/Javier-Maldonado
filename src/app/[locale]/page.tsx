@@ -1,24 +1,29 @@
 import { HeroSection } from "@/components/home/HeroSection";
-import { TrustBar } from "@/components/home/TrustBar";
-import { ServiceJourney } from "@/components/home/ServiceJourney";
-import { FeaturedListings } from "@/components/home/FeaturedListings";
-import { AreasMap } from "@/components/home/AreasMap";
+import { TrustStrip } from "@/components/home/TrustStrip";
+import { ObjectionsSection } from "@/components/home/ObjectionsSection";
+import { MethodSection } from "@/components/home/MethodSection";
+import { GuideBox } from "@/components/home/GuideBox";
 import { CalculatorPreview } from "@/components/home/CalculatorPreview";
+import { AreasMap } from "@/components/home/AreasMap";
+import { MarketSection } from "@/components/home/MarketSection";
 import { TestimonialsSection } from "@/components/home/TestimonialsSection";
+import { AboutSection } from "@/components/home/AboutSection";
 import { FinalCTA } from "@/components/home/FinalCTA";
-import { PageTransition } from "@/components/ui/PageTransition";
 
 export default function HomePage() {
   return (
-    <PageTransition>
+    <>
       <HeroSection />
-      <TrustBar />
-      <ServiceJourney />
-      <FeaturedListings />
-      <AreasMap />
+      <TrustStrip />
+      <ObjectionsSection />
+      <MethodSection />
+      <GuideBox />
       <CalculatorPreview />
+      <AreasMap />
+      <MarketSection />
       <TestimonialsSection />
+      <AboutSection />
       <FinalCTA />
-    </PageTransition>
+    </>
   );
 }

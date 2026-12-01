@@ -1,7 +1,7 @@
 // Client-safe helpers (no database imports).
 export const IMAGE_SLOTS = [
-  { key: "logo", label: "Logo", fallback: "/logo.png" },
-  { key: "heroBackground", label: "Home hero background", fallback: "/hero-bg.png" },
+  { key: "logo", label: "Logo", fallback: "/logo-horizontal.svg" },
+  { key: "heroBackground", label: "Home hero background", fallback: "/hero.jpg" },
   { key: "aboutImage", label: "About page image (optional, replaces logo panel)", fallback: "" },
 ] as const;
 export type ImageSlotKey = (typeof IMAGE_SLOTS)[number]["key"];

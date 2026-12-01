@@ -6,11 +6,7 @@ import {
   setRequestLocale,
 } from "next-intl/server";
 import { notFound } from "next/navigation";
-import {
-  Barlow_Condensed,
-  Instrument_Serif,
-  Manrope,
-} from "next/font/google";
+import { League_Spartan, Libre_Baskerville } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import {
   applyOverrides,
@@ -20,29 +16,21 @@ import {
 } from "@/lib/site-content";
 import { SiteContextProvider } from "@/lib/site-context";
 import { Providers } from "@/components/providers/Providers";
-import { IntroGate } from "@/components/providers/IntroGate";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MobileCTA } from "@/components/layout/MobileCTA";
 import { RealEstateAgentJsonLd } from "@/components/seo/JsonLd";
 
-const instrumentSerif = Instrument_Serif({
-  weight: "400",
+const leagueSpartan = League_Spartan({
   subsets: ["latin"],
-  variable: "--font-instrument-serif",
+  variable: "--font-league-spartan",
   display: "swap",
 });
 
-const manrope = Manrope({
+const libreBaskerville = Libre_Baskerville({
+  weight: ["400", "700"],
   subsets: ["latin"],
-  variable: "--font-manrope",
-  display: "swap",
-});
-
-const barlowCondensed = Barlow_Condensed({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  variable: "--font-barlow-condensed",
+  variable: "--font-libre-baskerville",
   display: "swap",
 });
 
@@ -114,23 +102,23 @@ export default async function LocaleLayout({
 
   return (
     <div
-      className={`site-shell ${instrumentSerif.variable} ${manrope.variable} ${barlowCondensed.variable} flex min-h-full w-full max-w-full flex-col overflow-x-clip antialiased bg-ivory text-midnight`}
+      className={`site-shell ${leagueSpartan.variable} ${libreBaskerville.variable} flex min-h-full w-full max-w-full flex-col overflow-x-clip antialiased bg-ivory text-midnight`}
     >
       <NextIntlClientProvider messages={messages}>
         <SiteContextProvider value={{ siteConfig, labelOverrides, images }}>
         <RealEstateAgentJsonLd config={siteConfig} />
         <Providers>
-          <IntroGate>
+          <>
             <a href="#main" className="skip-link">
               Skip to content
             </a>
             <Header />
-            <main id="main" className="flex-1 w-full max-w-full overflow-x-clip pb-24 lg:pb-0">
+            <main id="main" className="flex-1 w-full max-w-full overflow-x-clip">
               {children}
             </main>
             <Footer />
             <MobileCTA />
-          </IntroGate>
+          </>
         </Providers>
         </SiteContextProvider>
       </NextIntlClientProvider>
