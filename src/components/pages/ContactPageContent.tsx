@@ -55,7 +55,6 @@ export function ContactPageContent() {
                     </a>
                   </li>
                 </ul>
-                <p className="mt-6 text-sm text-slate/60">{siteConfig.brokerage}</p>
               </GradientCard>
             </div>
           </div>

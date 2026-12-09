@@ -68,7 +68,7 @@ export function PurchaseCalculator() {
       title={t("calculators.purchase")}
       subtitle={
         locale === "es"
-          ? "Calcule el efectivo necesario para cerrar su compra."
+          ? "Calcula el efectivo necesario para cerrar tu compra."
           : "Calculate total cash required to close your purchase."
       }
       onReset={reset}

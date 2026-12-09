@@ -8,9 +8,9 @@ const es = {
     menu: [
       { href: "/buy", label: "Comprar" },
       { href: "/calculators", label: "Calculadoras" },
-      { href: "/resources", label: "Guías gratis" },
-      { href: "/resources", label: "Mercado GTA" },
+      { href: "/resources", label: "Actualidad" },
       { href: "/about", label: "Sobre mí" },
+      { href: "/contact", label: "Contacto" },
     ],
     more: "Más",
     moreItems: [
@@ -83,12 +83,13 @@ const es = {
   },
   calculators: {
     h2: "Conoce tus números antes de comprar.",
-    subtitle: "Cuatro calculadoras, un resultado claro en cada una.",
+    subtitle: "Cinco herramientas, un resultado claro en cada una.",
     items: [
       { href: "/calculators/mortgage", title: "Calculadora hipotecaria", desc: "Estima tu pago mensual." },
       { href: "/calculators/purchase", title: "Calculadora de compra", desc: "Mira el dinero total que necesitas al cierre." },
       { href: "/calculators/cmhc", title: "Seguro CMHC", desc: "Estima tu prima de seguro." },
-      { href: "/calculators/land-transfer", title: "Impuesto de transferencia", desc: "Ontario y Toronto, calculado por ti." },
+      { href: "/calculators/land-transfer-tax", title: "Impuesto de transferencia", desc: "Ontario y Toronto, calculado por ti." },
+      { href: "/calculators/home-worth", title: "Valor de tu hogar", desc: "Solicita una valoración personalizada." },
     ],
     footnote:
       "¿No sabes cómo leer los resultados? Agenda una llamada gratis y los revisamos juntos.",
@@ -123,15 +124,11 @@ const es = {
   },
   testimonials: {
     h2: "Familias que ya dieron el paso con claridad",
-    items: [
-      { name: "Cliente", location: "Etobicoke", quote: "Javier hizo que nuestra primera compra se sintiera tranquila e informada en cada paso." },
-      { name: "", location: "", quote: "Testimonio 2 — pendiente (nombre + barrio)" },
-      { name: "", location: "", quote: "Testimonio 3 — pendiente (nombre + barrio)" },
-    ],
+    items: [] as { name: string; location: string; quote: string }[],
   },
   about: {
     h2: "Conoce a Javier, tu guía en el mercado del GTA",
-    bio: "Javier Maldonado es Realtor® con licencia en Avila Realty Group Inc., Brokerage, y ayuda a primeros compradores en Toronto, Peel y Halton.",
+    bio: "Javier Maldonado ayuda a primeros compradores en Toronto, Peel y Halton.",
     second: "Trabaja en inglés y español, explica cada paso en palabras claras y nunca te presiona para apurarte.",
     story: [
       "Llegué a Canadá desde Venezuela para comenzar de nuevo. Sé lo abrumador que es comprar tu primera casa aquí: demasiada información y nadie que te diga por dónde empezar.",
@@ -139,7 +136,7 @@ const es = {
       "Cuento con el respaldo de un equipo con más de 25 años de experiencia. Te acompaño paso a paso en Toronto, Peel y Halton.",
     ],
     button: "Agenda mi llamada de diagnóstico gratis de 15 minutos",
-    alt: "Javier Maldonado, Realtor®",
+    alt: "Javier Maldonado",
   },
   finalCta: {
     h2: "¿Listo para saber qué tan cerca estás de tu primera casa?",
@@ -149,12 +146,14 @@ const es = {
   },
   footer: {
     legal: [
-      { href: "/terms", label: "Aviso legal" },
+      { href: "/disclaimer", label: "Aviso legal" },
       { href: "/privacy", label: "Política de privacidad" },
       { href: "/terms", label: "Términos de uso" },
-      { href: "/privacy", label: "Accesibilidad" },
+      { href: "/accessibility", label: "Accesibilidad" },
     ],
-    license: "Realtor® en Ontario",
+    license: "Realtor® con licencia en Ontario",
+    contact: "Contacto",
+    rights: "© 2026 Javier Maldonado. Todos los derechos reservados.",
   },
 };
 
@@ -163,9 +162,9 @@ const en: typeof es = {
     menu: [
       { href: "/buy", label: "Buy" },
       { href: "/calculators", label: "Calculators" },
-      { href: "/resources", label: "Free Guides" },
-      { href: "/resources", label: "GTA Market" },
+      { href: "/resources", label: "News & Guides" },
       { href: "/about", label: "About" },
+      { href: "/contact", label: "Contact" },
     ],
     more: "More",
     moreItems: [
@@ -234,12 +233,13 @@ const en: typeof es = {
   },
   calculators: {
     h2: "Know Your Numbers Before You Buy.",
-    subtitle: "Four calculators, one clear result in each.",
+    subtitle: "Five tools, one clear result in each.",
     items: [
       { href: "/calculators/mortgage", title: "Mortgage Calculator", desc: "Estimate your monthly payment." },
       { href: "/calculators/purchase", title: "Purchase Calculator", desc: "See the total cash you need at closing." },
       { href: "/calculators/cmhc", title: "CMHC Insurance", desc: "Estimate your insurance premium." },
-      { href: "/calculators/land-transfer", title: "Land Transfer Tax", desc: "Ontario and Toronto, calculated for you." },
+      { href: "/calculators/land-transfer-tax", title: "Land Transfer Tax", desc: "Ontario and Toronto, calculated for you." },
+      { href: "/calculators/home-worth", title: "Home Worth", desc: "Request a personalized home valuation." },
     ],
     footnote:
       "Not sure how to read the results? Book a free call and we'll go through them together.",
@@ -274,15 +274,11 @@ const en: typeof es = {
   },
   testimonials: {
     h2: "Families who already took the step with clarity",
-    items: [
-      { name: "Client", location: "Etobicoke", quote: "Javier made our first home purchase feel calm and informed at every step." },
-      { name: "", location: "", quote: "Testimonial 2 — pending (name + neighbourhood)" },
-      { name: "", location: "", quote: "Testimonial 3 — pending (name + neighbourhood)" },
-    ],
+    items: [] as { name: string; location: string; quote: string }[],
   },
   about: {
     h2: "Meet Javier, your guide through the GTA market",
-    bio: "Javier Maldonado is a licensed Realtor® with Avila Realty Group Inc., Brokerage, helping first-time buyers across Toronto, Peel and Halton.",
+    bio: "Javier Maldonado helps first-time buyers across Toronto, Peel and Halton.",
     second: "He works in English and Spanish, explains every step in plain language, and never pushes you to rush.",
     story: [
       "I came to Canada from Venezuela to start over. I know how overwhelming it is to buy your first home here: too much information and no one to tell you where to start.",
@@ -290,7 +286,7 @@ const en: typeof es = {
       "I have the backing of a team with more than 25 years of experience. I walk with you step by step in Toronto, Peel and Halton.",
     ],
     button: "Book my free 15-minute diagnostic call",
-    alt: "Javier Maldonado, Realtor®",
+    alt: "Javier Maldonado",
   },
   finalCta: {
     h2: "Ready to find out how close you are to your first home?",
@@ -300,12 +296,14 @@ const en: typeof es = {
   },
   footer: {
     legal: [
-      { href: "/terms", label: "Disclaimer" },
+      { href: "/disclaimer", label: "Disclaimer" },
       { href: "/privacy", label: "Privacy Policy" },
       { href: "/terms", label: "Terms of Use" },
-      { href: "/privacy", label: "Accessibility" },
+      { href: "/accessibility", label: "Accessibility" },
     ],
     license: "Licensed Realtor® in Ontario",
+    contact: "Contact",
+    rights: "© 2026 Javier Maldonado. All rights reserved.",
   },
 };
 
@@ -316,13 +314,29 @@ export const PHONE_HREF = "tel:+16476384303";
 export const WHATSAPP_HREF = "https://wa.me/16476384303";
 export const EMAIL = "jamaldonado@live.ca";
 
-export const FOOTER_DISCLAIMER = [
-  "Javier Maldonado is a Real Estate Agent with Avila Realty Group Inc., Brokerage.",
-  "The information on this website is provided for general information only. Property information is believed to be accurate but is not guaranteed, and should be independently verified before you rely on it. Market data, prices and trends shown here describe the past and present market; they are not a promise of future results. Mortgage calculator results are estimates only, based on the numbers you enter, and are not a mortgage approval or a commitment to lend.",
-  "Real estate commissions, service fees and rebates in Ontario are not fixed by law or by any real estate board.",
-  "This website is not intended to solicit buyers, sellers, landlords or tenants who are already under a written representation agreement with another real estate brokerage.",
-  "Nothing on this website is legal, tax or financial advice. For advice about your own situation, talk to a qualified professional.",
-];
+export const FOOTER_DISCLAIMER: Record<HomeLocale, string[]> = {
+  en: [
+    "Javier Maldonado is a Real Estate Agent with Avila Realty Group Inc., Brokerage.",
+    "The information on this website is provided for general informational purposes only. Property information is believed to be accurate but is not guaranteed and should be independently verified. Market data, prices and trends describe the past and present market and are not a promise of future results. Mortgage calculator results are estimates only and are not a mortgage approval or a commitment to lend.",
+    "Real estate commissions and fees are not set by any board, association or MLS®.",
+    "This website is not intended to solicit properties currently listed for sale or lease.",
+    "Nothing on this website constitutes financial, mortgage, tax, or legal advice.",
+  ],
+  es: [
+    "Javier Maldonado es agente inmobiliario de Avila Realty Group Inc., Brokerage.",
+    "La información de este sitio web se proporciona únicamente con fines informativos generales. Se considera que la información de las propiedades es precisa, pero no está garantizada y debe verificarse de forma independiente. Los datos, precios y tendencias del mercado describen el mercado pasado y actual y no son una promesa de resultados futuros. Los resultados de las calculadoras hipotecarias son solo estimaciones y no constituyen una aprobación hipotecaria ni un compromiso de préstamo.",
+    "Las comisiones y los honorarios inmobiliarios no los fija ninguna junta, asociación ni sistema MLS®.",
+    "Este sitio web no pretende solicitar propiedades que se encuentren actualmente listadas para la venta o el alquiler.",
+    "Nada de lo contenido en este sitio web constituye asesoramiento financiero, hipotecario, fiscal o legal.",
+  ],
+};
+
+export const SITE_DISCLAIMER_ES =
+  "Los resultados son estimaciones únicamente con fines informativos generales y no constituyen asesoramiento financiero, hipotecario, legal ni fiscal. Las reglas y las tasas pueden cambiar. Confirma todos los montos con profesionales calificados y fuentes oficiales.";
+
+/** Owner's Google Calendar appointment page (booking). */
+export const GOOGLE_CALENDAR_URL =
+  "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2K2QMHhAKiUEr6VeRbt2kOhPZl-zzdcWvDB5Lvjf3ulzj8Qlzs1Y6hjO0Fm5d-W2gluj141WPm";
 
 export function useHomeCopy() {
   const locale = useLocale() as HomeLocale;

@@ -135,7 +135,7 @@ const es: LabelTree = {
     purchase: "Calculadora de compra",
     cmhc: "Seguro CMHC",
     landTransfer: "Impuesto de transferencia",
-    homeWorth: "Valor de su hogar",
+    homeWorth: "Valor de tu hogar",
   },
   forms: {
     name: "Nombre completo",
@@ -145,7 +145,7 @@ const es: LabelTree = {
     submit: "Enviar",
     sending: "Enviando…",
     success: "Gracias — nos pondremos en contacto pronto.",
-    error: "Algo salió mal. Inténtelo de nuevo.",
+    error: "Algo salió mal. Inténtalo de nuevo.",
     next: "Siguiente",
     back: "Atrás",
     address: "Dirección de la propiedad",
@@ -172,8 +172,8 @@ const es: LabelTree = {
     areasWeServe: "Zonas que servimos",
     calculatorPreview: "Planifique con confianza",
     testimonials: "Historias de clientes",
-    finalCta: "¿Listo para su próximo paso?",
-    finalCtaSub: "Reserve una consulta privada con Javier.",
+    finalCta: "¿Listo para tu próximo paso?",
+    finalCtaSub: "Reserva una consulta privada con Javier.",
   },
   calculators_ui: {
     reset: "Restablecer",

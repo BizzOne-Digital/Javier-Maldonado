@@ -184,6 +184,8 @@ export const resourceSchema = z.object({
   fileUrl: z.string().min(1),
   publicId: z.string().optional(),
   published: z.boolean().optional().default(false),
+  category: z.enum(["market", "guide"]).optional().default("guide"),
+  image: z.string().optional(),
   en: z.object({ title: z.string().optional(), description: z.string().optional() }).optional(),
   es: z.object({ title: z.string().optional(), description: z.string().optional() }).optional(),
 });

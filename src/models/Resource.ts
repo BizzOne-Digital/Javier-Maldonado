@@ -6,6 +6,8 @@ export interface IResource extends Document {
   publicId: string;
   downloadCount: number;
   published: boolean;
+  category: "market" | "guide";
+  image?: string;
   en: { title: string; description: string };
   es: { title: string; description: string };
   createdAt: Date;
@@ -19,6 +21,8 @@ const ResourceSchema = new Schema<IResource>(
     publicId: String,
     downloadCount: { type: Number, default: 0 },
     published: { type: Boolean, default: false },
+    category: { type: String, enum: ["market", "guide"], default: "guide" },
+    image: String,
     en: { title: String, description: String },
     es: { title: String, description: String },
   },

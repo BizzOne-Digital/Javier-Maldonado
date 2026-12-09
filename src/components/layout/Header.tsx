@@ -43,12 +43,12 @@ export function Header() {
 
   const linkClass = (href: string) =>
     cn(
-      "font-label text-base font-semibold transition-colors",
+      "font-label text-[15px] font-semibold transition-colors",
       isActive(href) ? "text-midnight underline decoration-copper decoration-2 underline-offset-8" : "text-midnight hover:text-copper"
     );
 
   const toggle = (
-    <div className="flex items-center gap-1 font-label text-base font-semibold" aria-label="Language">
+    <div className="flex items-center gap-1 font-label text-[15px] font-semibold" aria-label="Language">
       {(["en", "es"] as const).map((loc, i) => (
         <span key={loc} className="flex items-center gap-1">
           {i > 0 && <span className="text-midnight/40">|</span>}
@@ -84,11 +84,11 @@ export function Header() {
               width={162}
               height={44}
               priority
-              className="h-11 w-auto object-contain lg:h-[54px]"
+              className="h-11 w-auto object-contain xl:h-[54px]"
             />
           </Link>
 
-          <nav className="hidden items-center gap-6 lg:flex" aria-label="Main">
+          <nav className="hidden items-center gap-5 whitespace-nowrap xl:flex" aria-label="Main">
             {c.menu.map((link) => (
               <Link key={link.label} href={link.href} className={linkClass(link.href)}>
                 {link.label}
@@ -104,7 +104,7 @@ export function Header() {
                 aria-expanded={moreOpen}
                 aria-haspopup="true"
                 onClick={() => setMoreOpen((v) => !v)}
-                className="flex items-center gap-1 font-label text-base font-semibold text-midnight hover:text-copper"
+                className="flex items-center gap-1 font-label text-[15px] font-semibold text-midnight hover:text-copper"
               >
                 {c.more}
                 <ChevronDown className="h-4 w-4" aria-hidden />
@@ -116,7 +116,7 @@ export function Header() {
                       key={item.href}
                       href={item.href}
                       onClick={() => setMoreOpen(false)}
-                      className="block rounded-md px-3 py-2 font-label text-base font-semibold text-midnight hover:bg-copper/20"
+                      className="block rounded-md px-3 py-2 font-label text-[15px] font-semibold text-midnight hover:bg-copper/20"
                     >
                       {item.label}
                     </Link>
@@ -126,24 +126,24 @@ export function Header() {
             </div>
           </nav>
 
-          <div className="hidden items-center gap-5 lg:flex">
+          <div className="hidden items-center gap-4 whitespace-nowrap xl:flex">
             {toggle}
             <a
               href={PHONE_HREF}
-              className="flex items-center gap-1.5 font-label text-base font-semibold text-midnight hover:text-copper"
+              className="flex items-center gap-1.5 font-label text-[15px] font-semibold text-midnight hover:text-copper"
             >
               <Phone className="h-4 w-4 text-copper" aria-hidden />
               {PHONE_DISPLAY}
             </a>
             <Link
               href="/booking"
-              className="shrink-0 rounded-md bg-copper px-5 py-2.5 font-label text-base font-bold text-midnight shadow-md transition-colors hover:bg-[#d8b56a]"
+              className="shrink-0 rounded-md bg-copper px-4 py-2.5 font-label text-[15px] font-bold text-midnight shadow-md transition-colors hover:bg-[#d8b56a]"
             >
               {c.cta}
             </Link>
           </div>
 
-          <div className="flex items-center gap-2 lg:hidden">
+          <div className="flex items-center gap-2 xl:hidden">
             {toggle}
             <button
               type="button"
@@ -160,7 +160,7 @@ export function Header() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
-            className="fixed inset-0 z-[60] lg:hidden"
+            className="fixed inset-0 z-[60] xl:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

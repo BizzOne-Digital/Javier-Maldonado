@@ -6,6 +6,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { PageHero } from "@/components/ui/PageHero";
 import { PageTransition } from "@/components/ui/PageTransition";
 import { GradientCard } from "@/components/ui/GradientCard";
+import { resolveTestimonials } from "@/lib/testimonials-data";
 
 interface TestimonialItem {
   _id: string;
@@ -23,7 +24,7 @@ interface TestimonialsPageContentProps {
 export function TestimonialsPageContent({ testimonials }: TestimonialsPageContentProps) {
   const locale = useLocale();
   const t = useTranslations("pages.testimonials");
-  const common = useTranslations("common");
+  const list = resolveTestimonials(testimonials, locale === "es" ? "es" : "en");
 
   return (
     <PageTransition>
@@ -36,15 +37,12 @@ export function TestimonialsPageContent({ testimonials }: TestimonialsPageConten
 
       <section className="py-16 md:py-24 bg-ivory">
         <div className="mx-auto max-w-7xl px-4 md:px-6">
-          {testimonials.length === 0 ? (
-            <p className="text-center text-slate/70 py-16 text-lg">{common("emptyTestimonials")}</p>
-          ) : (
-            <div className="grid gap-8 md:grid-cols-2">
-              {testimonials.map((item, i) => {
-                const quote = locale === "es" ? item.es.quote : item.en.quote;
+          <div className="grid gap-8 md:grid-cols-2">
+              {list.map((item, i) => {
+                const quote = item.quote;
                 return (
                   <motion.div
-                    key={item._id}
+                    key={item.id}
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -66,7 +64,6 @@ export function TestimonialsPageContent({ testimonials }: TestimonialsPageConten
                 );
               })}
             </div>
-          )}
         </div>
       </section>
     </PageTransition>

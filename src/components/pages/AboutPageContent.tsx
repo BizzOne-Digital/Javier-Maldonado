@@ -31,7 +31,6 @@ export function AboutPageContent() {
                 subtitle={t("storySubtitle")}
               />
               <p className="mt-8 text-slate/85 leading-relaxed text-lg">{t("storyBody")}</p>
-              <p className="mt-4 text-sm text-slate/60">{siteConfig.brokerage}</p>
             </div>
             <motion.div
               initial={{ opacity: 0, scale: 0.96 }}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="60 70 970 760" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#021D3B;}
+	.st1{fill:#001D3B;}
+	.st2{fill:#CCA759;}
+</style>
+<g>
+	<g xmlns="http://www.w3.org/2000/svg" transform="translate(-954.56 -386.33) scale(0.99860)">
+		<path class="st0" d="M1304,479.5l107.6,75.1V1040c0,0,2,154.3-186.8,152.3c0,0-176.7,16.2-197-152.3h111.7c0,0,0,114.4,80.2,122.2    s82.2-97.8,82.2-97.8L1304,479.5z" />
+		<polygon class="st1" points="1464.5,591.2 1809.7,830.8 1809.7,923.7 1464.5,685.8   " />
+		<polygon class="st1" points="1720.3,706.9 1799.5,761.8 1968.1,674.5 1968.1,575.1   " />
+		<polygon class="st1" points="1862.5,1190.3 1972.1,1190.3 1972.1,572.9 1964.5,577 1862.5,729.2   " />
+		<polygon class="st2" points="1462.4,845 1545.7,800.4 1545.7,1190.3 1462.4,1190.3   " />
+		<rect x="1604.6" y="924.2" class="st0" width="40.6" height="40.6" />
+		<rect x="1661.4" y="924.2" class="st0" width="40.6" height="40.6" />
+		<rect x="1604.6" y="981.1" class="st0" width="40.6" height="40.6" />
+		<rect x="1661.4" y="981.1" class="st0" width="40.6" height="40.6" />
+	</g>
+</g>
+</svg>

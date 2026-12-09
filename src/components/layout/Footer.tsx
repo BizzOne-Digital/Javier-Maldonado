@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/SocialIcons";
 import { Link } from "@/i18n/routing";
 import { useSiteConfig } from "@/lib/site-context";
+import { useLocale } from "next-intl";
 import {
   EMAIL,
   FOOTER_DISCLAIMER,
@@ -22,6 +23,7 @@ const ADDRESS = "2-8 Bexhill Crt., Etobicoke, ON M9A 3A8";
 export function Footer() {
   const siteConfig = useSiteConfig();
   const c = useHomeCopy().footer;
+  const locale = useLocale() === "en" ? "en" : "es";
 
   return (
     <footer className="w-full max-w-full overflow-hidden bg-midnight text-white">
@@ -44,10 +46,11 @@ export function Footer() {
               height={60}
               className="h-14 w-auto object-contain"
             />
-            <p className="text-base text-white/90">Avila Realty Group Inc., Brokerage</p>
             <p className="text-base font-semibold text-copper">{c.license}</p>
           </div>
 
+          <div>
+          <h2 className="mb-3 font-label text-sm font-bold uppercase tracking-[0.2em] text-copper">{c.contact}</h2>
           <ul className="space-y-3 text-base text-white/90">
             <li className="flex items-start gap-2">
               <MapPin className="mt-1 h-4 w-4 shrink-0 text-copper" aria-hidden />
@@ -66,6 +69,7 @@ export function Footer() {
               </a>
             </li>
           </ul>
+          </div>
 
           <div className="space-y-5">
             <ul className="space-y-2 text-base">
@@ -100,10 +104,10 @@ export function Footer() {
 
         {/* Full legal disclaimer (English source text, shown in both views for now). */}
         <div className="mt-10 space-y-3 border-t border-white/20 pt-8 text-base leading-relaxed text-white/85">
-          {FOOTER_DISCLAIMER.map((p) => (
+          {FOOTER_DISCLAIMER[locale].map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <p className="pt-2">© 2026 Javier Maldonado. All rights reserved.</p>
+          <p className="pt-2">{c.rights}</p>
         </div>
       </div>
     </footer>

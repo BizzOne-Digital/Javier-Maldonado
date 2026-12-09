@@ -3,14 +3,14 @@
 import { useState } from "react";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { useHomeCopy } from "@/lib/home-copy";
+import type { TestimonialView } from "@/lib/testimonials-data";
 
-// Only testimonial 1 is real. 2 and 3 are placeholders (do not invent).
-export function TestimonialsSection() {
+export function TestimonialsSection({ items }: { items: TestimonialView[] }) {
   const c = useHomeCopy().testimonials;
   const [index, setIndex] = useState(0);
-  const current = c.items[index];
-  const next = () => setIndex((i) => (i + 1) % c.items.length);
-  const prev = () => setIndex((i) => (i - 1 + c.items.length) % c.items.length);
+  const current = items[index];
+  const next = () => setIndex((i) => (i + 1) % items.length);
+  const prev = () => setIndex((i) => (i - 1 + items.length) % items.length);
 
   return (
     <section className="bg-midnight py-14 md:py-20">
@@ -35,7 +35,7 @@ export function TestimonialsSection() {
             <ChevronLeft className="h-5 w-5" />
           </button>
           <div className="flex gap-2">
-            {c.items.map((_, i) => (
+            {items.map((_, i) => (
               <button
                 key={i}
                 type="button"

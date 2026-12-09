@@ -58,7 +58,7 @@ export function MortgageCalculator() {
       title={t("calculators.mortgage")}
       subtitle={
         locale === "es"
-          ? "Estime su pago hipotecario mensual o bisemanal."
+          ? "Estima tu pago hipotecario mensual o bisemanal."
           : "Estimate your monthly or bi-weekly mortgage payment."
       }
       onReset={reset}

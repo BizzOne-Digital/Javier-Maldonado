@@ -1,18 +1,20 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { SITE_DISCLAIMER_ES } from "@/lib/home-copy";
 import { useSiteConfig } from "@/lib/site-context";
 import { PageHero } from "@/components/ui/PageHero";
 import { PageTransition } from "@/components/ui/PageTransition";
 import { GradientCard } from "@/components/ui/GradientCard";
 
 interface LegalPageContentProps {
-  namespace: "pages.privacy" | "pages.terms";
+  namespace: "pages.privacy" | "pages.terms" | "pages.disclaimer" | "pages.accessibility";
 }
 
 export function LegalPageContent({ namespace }: LegalPageContentProps) {
   const siteConfig = useSiteConfig();
+  const locale = useLocale();
   const t = useTranslations(namespace);
   const sections = t.raw("sections") as { heading: string; body: string }[];
 
@@ -37,7 +39,7 @@ export function LegalPageContent({ namespace }: LegalPageContentProps) {
             </motion.div>
           ))}
 
-          <p className="text-sm text-slate/60 text-center pt-4">{siteConfig.disclaimer}</p>
+          <p className="text-sm text-slate/60 text-center pt-4">{locale === "es" ? SITE_DISCLAIMER_ES : siteConfig.disclaimer}</p>
         </div>
       </section>
     </PageTransition>

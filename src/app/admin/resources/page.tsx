@@ -14,12 +14,19 @@ interface Resource {
   fileUrl: string;
   publicId?: string;
   published: boolean;
+  category?: "market" | "guide";
+  image?: string;
   en?: { title?: string; description?: string };
+  es?: { title?: string; description?: string };
 }
 
 const emptyForm = {
+  category: "guide" as "market" | "guide",
+  image: "",
   title: "",
   description: "",
+  titleEs: "",
+  descriptionEs: "",
   fileUrl: "",
   publicId: "",
   published: false,
@@ -57,8 +64,12 @@ export default function AdminResourcesPage() {
   const openEdit = (resource: Resource) => {
     setEditing(resource);
     setForm({
+      category: resource.category || "guide",
+      image: resource.image || "",
       title: resource.en?.title || "",
       description: resource.en?.description || "",
+      titleEs: resource.es?.title || "",
+      descriptionEs: resource.es?.description || "",
       fileUrl: resource.fileUrl,
       publicId: resource.publicId || "",
       published: resource.published,
@@ -104,7 +115,10 @@ export default function AdminResourcesPage() {
       fileUrl: form.fileUrl,
       publicId: form.publicId || undefined,
       published: form.published,
+      category: form.category,
+      image: form.image || undefined,
       en: { title: form.title, description: form.description },
+      es: { title: form.titleEs, description: form.descriptionEs },
     };
 
     const res = editing
@@ -151,7 +165,12 @@ export default function AdminResourcesPage() {
             header: "Title",
             render: (row) => (row as unknown as Resource).en?.title || "—",
           },
-          { key: "slug", header: "Slug" },
+          {
+            key: "category",
+            header: "Section",
+            render: (row) =>
+              (row as unknown as Resource).category === "market" ? "Mercado GTA / GTA Market" : "Guías gratis / Free Guides",
+          },
           {
             key: "fileUrl",
             header: "File",
@@ -204,6 +223,13 @@ export default function AdminResourcesPage() {
       >
         <div className="space-y-4">
           <div>
+            <label className={labelClass}>Section (ACTUALIDAD)</label>
+            <select className={inputClass} value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value as "market" | "guide" })}>
+              <option value="market">Mercado GTA / GTA Market (monthly Market Watch)</option>
+              <option value="guide">Guías gratis / Free Guides (first-time buyers)</option>
+            </select>
+          </div>
+          <div>
             <label className={labelClass}>Title (EN)</label>
             <input className={inputClass} value={form.title} onChange={(e) => setForm({ ...form, title: e.target.value })} required />
           </div>
@@ -212,7 +238,19 @@ export default function AdminResourcesPage() {
             <textarea className={inputClass} rows={3} value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} />
           </div>
           <div>
-            <label className={labelClass}>File</label>
+            <label className={labelClass}>Título (ES)</label>
+            <input className={inputClass} value={form.titleEs} onChange={(e) => setForm({ ...form, titleEs: e.target.value })} />
+          </div>
+          <div>
+            <label className={labelClass}>Descripción (ES)</label>
+            <textarea className={inputClass} rows={3} value={form.descriptionEs} onChange={(e) => setForm({ ...form, descriptionEs: e.target.value })} />
+          </div>
+          <div>
+            <label className={labelClass}>Cover image URL (optional, e.g. the infographic preview)</label>
+            <input className={inputClass} value={form.image} onChange={(e) => setForm({ ...form, image: e.target.value })} placeholder="https://..." />
+          </div>
+          <div>
+            <label className={labelClass}>File (PDF or image)</label>
             <div className="flex items-center gap-3">
               <input
                 ref={fileRef}

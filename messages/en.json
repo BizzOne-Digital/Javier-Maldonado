@@ -96,7 +96,7 @@
       "subtitle": "Javier Maldonado provides clear, bilingual real estate support across Etobicoke, Mississauga, Milton, Brampton, and Oakville.",
       "storyTitle": "A Relationship-First Approach",
       "storySubtitle": "Real estate decisions are personal. Javier focuses on listening first, then building a plan that fits your goals, timeline, and comfort level.",
-      "storyBody": "Whether you are purchasing your first home, preparing to sell, searching for a rental, or evaluating an investment property, you receive straightforward guidance without pressure. Javier works with Avila Realty Group Inc., Brokerage and serves clients throughout the Greater Toronto Area in English and Spanish.",
+      "storyBody": "I came to Canada from Venezuela to start again. I know how overwhelming it is to buy your first home here: too much information and no one to tell you where to start. That's why, before we look at a single house, we review your situation together: your status, credit, income, and affordability. If you don't qualify yet, we build a plan together — step by step — so you can qualify and buy with confidence.",
       "valuesEyebrow": "How We Work",
       "valuesTitle": "Principles That Guide Every Client",
       "values": [
@@ -287,13 +287,18 @@
       "metaDescription": "Request a personalized market conversation about your home's value."
     },
     "resources": {
-      "metaTitle": "Resources & Guides",
-      "metaDescription": "Downloadable guides and resources for GTA buyers, sellers, and investors.",
-      "eyebrow": "Resources",
-      "title": "Guides for Your Next Move",
-      "subtitle": "Practical resources to help you prepare for buying, selling, or investing.",
-      "empty": "Resources will be published here as they become available.",
-      "download": "Request Download"
+      "metaTitle": "News & Guides",
+      "metaDescription": "GTA market updates and free guides for GTA buyers, sellers, and investors.",
+      "eyebrow": "News & Guides",
+      "title": "GTA Market & Free Guides",
+      "subtitle": "Stay on top of the market and get ready to buy with practical resources.",
+      "empty": "Content will be published here soon.",
+      "download": "Download",
+      "marketTitle": "GTA Market",
+      "marketSubtitle": "The monthly TRREB Market Watch, explained in plain words.",
+      "guidesTitle": "Free Guides",
+      "guidesSubtitle": "Guides for first-time buyers in Ontario.",
+      "open": "View"
     },
     "testimonials": {
       "metaTitle": "Client Testimonials",
@@ -362,7 +367,7 @@
       "sections": [
         {
           "heading": "General Information",
-          "body": "This website is operated by Javier Maldonado in affiliation with Avila Realty Group Inc., Brokerage. Content is provided for general informational purposes and does not constitute legal, financial, or tax advice."
+          "body": "This website is operated by Javier Maldonado. Content is provided for general informational purposes and does not constitute legal, financial, or tax advice."
         },
         {
           "heading": "Calculator Estimates",
@@ -388,6 +393,60 @@
       "empty": "Services are coming soon.",
       "cta": "Book a Consultation",
       "back": "All Services"
+    },
+    "disclaimer": {
+      "metaTitle": "Disclaimer",
+      "metaDescription": "Disclaimer for Javier Maldonado Real Estate.",
+      "eyebrow": "Legal",
+      "title": "Disclaimer",
+      "subtitle": "Important information about the content of this website.",
+      "sections": [
+        {
+          "heading": "General information",
+          "body": "The information on this website is provided for general informational purposes only. Property information is believed to be accurate but is not guaranteed and should be independently verified before you rely on it."
+        },
+        {
+          "heading": "Market data and calculators",
+          "body": "Market data, prices and trends describe the past and present market; they are not a promise of future results. Mortgage calculator results are estimates only, based on the numbers you enter, and are not a mortgage approval or a commitment to lend."
+        },
+        {
+          "heading": "Commissions and fees",
+          "body": "Real estate commissions and fees are not set by any board, association or MLS®."
+        },
+        {
+          "heading": "Existing representation",
+          "body": "This website is not intended to solicit properties currently listed for sale or lease, or buyers, sellers, landlords or tenants already under a written representation agreement with another real estate brokerage."
+        },
+        {
+          "heading": "Not professional advice",
+          "body": "Nothing on this website constitutes financial, mortgage, tax, or legal advice. For advice about your own situation, talk to a qualified professional."
+        }
+      ]
+    },
+    "accessibility": {
+      "metaTitle": "Accessibility",
+      "metaDescription": "Accessibility statement for javiermaldonado.ca.",
+      "eyebrow": "Legal",
+      "title": "Accessibility",
+      "subtitle": "Our commitment to a website everyone can use.",
+      "sections": [
+        {
+          "heading": "Our goal",
+          "body": "We want everyone to be able to use this website, including people using screen readers, keyboard navigation or other assistive technology. Our aim is to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA."
+        },
+        {
+          "heading": "What we do",
+          "body": "Clear, readable text and good colour contrast. Text alternatives for meaningful images. Pages that can be navigated by keyboard. Forms with clear labels."
+        },
+        {
+          "heading": "If you have trouble using this website",
+          "body": "Call 647-638-4303 or write to jamaldonado@live.ca and tell us what you need. We will help you directly, for example by sending the information another way or by phone."
+        },
+        {
+          "heading": "Feedback",
+          "body": "If you find an accessibility problem on this website, please let us know so we can fix it."
+        }
+      ]
     }
   }
 }

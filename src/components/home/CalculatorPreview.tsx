@@ -8,14 +8,14 @@ export function CalculatorPreview() {
   const c = useHomeCopy().calculators;
   return (
     <section className="bg-ivory py-14 md:py-20">
-      <div className="mx-auto max-w-5xl px-4 md:px-6">
+      <div className="mx-auto max-w-6xl px-4 md:px-6">
         <h2 className="text-center font-display text-3xl font-bold leading-tight text-midnight md:text-4xl">
           {c.h2}
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-center text-base text-midnight/85 md:text-lg">
           {c.subtitle}
         </p>
-        <div className="mt-10 grid grid-cols-2 gap-3 md:gap-6 lg:grid-cols-4">
+        <div className="mt-10 grid grid-cols-2 gap-3 md:gap-6 lg:grid-cols-5">
           {c.items.map((item) => (
             <Link
               key={item.href}

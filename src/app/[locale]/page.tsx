@@ -1,3 +1,6 @@
+import { setRequestLocale } from "next-intl/server";
+import { getPublishedTestimonials } from "@/lib/data";
+import { resolveTestimonials } from "@/lib/testimonials-data";
 import { HeroSection } from "@/components/home/HeroSection";
 import { TrustStrip } from "@/components/home/TrustStrip";
 import { ObjectionsSection } from "@/components/home/ObjectionsSection";
@@ -10,7 +13,13 @@ import { TestimonialsSection } from "@/components/home/TestimonialsSection";
 import { AboutSection } from "@/components/home/AboutSection";
 import { FinalCTA } from "@/components/home/FinalCTA";
 
-export default function HomePage() {
+export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const testimonials = resolveTestimonials(
+    await getPublishedTestimonials(),
+    locale === "en" ? "en" : "es"
+  );
   return (
     <>
       <HeroSection />
@@ -21,7 +30,7 @@ export default function HomePage() {
       <CalculatorPreview />
       <AreasMap />
       <MarketSection />
-      <TestimonialsSection />
+      <TestimonialsSection items={testimonials} />
       <AboutSection />
       <FinalCTA />
     </>

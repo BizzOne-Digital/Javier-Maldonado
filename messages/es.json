@@ -45,15 +45,15 @@
     "callNow": "Llamar Ahora",
     "emailUs": "Enviar Email",
     "submit": "Enviar",
-    "consent": "Consiento ser contactado sobre mi consulta.",
+    "consent": "Acepto que me contacten sobre mi consulta.",
     "loading": "Cargando...",
-    "error": "Algo salió mal. Por favor intente de nuevo.",
+    "error": "Algo salió mal. Por favor inténtalo de nuevo.",
     "success": "Gracias por contactar a Javier Maldonado Real Estate.",
-    "disclaimer": "Los resultados son estimaciones con fines informativos generales y no constituyen asesoramiento financiero, hipotecario, legal o fiscal. Las reglas y tasas pueden cambiar. Confirme todos los montos con profesionales calificados y fuentes oficiales.",
+    "disclaimer": "Los resultados son estimaciones únicamente con fines informativos generales y no constituyen asesoramiento financiero, hipotecario, legal ni fiscal. Las reglas y las tasas pueden cambiar. Confirma todos los montos con profesionales calificados y fuentes oficiales.",
     "emptyListings": "Nuevas oportunidades están en preparación. Contacte a Javier para propiedades actuales en el GTA.",
     "emptyTestimonials": "Las historias de clientes aparecerán aquí cuando se compartan.",
-    "bookingNote": "Su consulta no está confirmada hasta que Javier o el equipo de la correduría se comunique con usted.",
-    "homeValueConfirm": "Gracias. Javier revisará la información de la propiedad y se comunicará con usted para discutir una evaluación personalizada del mercado."
+    "bookingNote": "Tu consulta no está confirmada hasta que Javier o el equipo de la correduría se comunique contigo.",
+    "homeValueConfirm": "Gracias. Javier revisará la información de la propiedad y se comunicará contigo para hablar de una evaluación personalizada del mercado."
   },
   "footer": {
     "brokerage": "Avila Realty Group Inc., Brokerage",
@@ -90,23 +90,23 @@
   "pages": {
     "about": {
       "metaTitle": "Acerca de Javier Maldonado",
-      "metaDescription": "Conozca a Javier Maldonado, profesional inmobiliario del GTA que ofrece orientación personalizada para compradores, vendedores, inquilinos e inversionistas.",
+      "metaDescription": "Conoce a Javier Maldonado, profesional inmobiliario del GTA que ofrece orientación personalizada para compradores, vendedores, inquilinos e inversionistas.",
       "eyebrow": "Acerca de",
       "title": "Orientación Personal para Cada Paso en el GTA",
       "subtitle": "Javier Maldonado ofrece apoyo inmobiliario claro y bilingüe en Etobicoke, Mississauga, Milton, Brampton y Oakville.",
       "storyTitle": "Un Enfoque Centrado en Relaciones",
-      "storySubtitle": "Las decisiones inmobiliarias son personales. Javier se enfoca en escuchar primero y luego construir un plan que se ajuste a sus metas, plazos y nivel de comodidad.",
-      "storyBody": "Ya sea que esté comprando su primera casa, preparándose para vender, buscando un alquiler o evaluando una propiedad de inversión, recibirá orientación directa sin presión. Javier trabaja con Avila Realty Group Inc., Brokerage y atiende clientes en todo el GTA en inglés y español.",
+      "storySubtitle": "Las decisiones inmobiliarias son personales. Javier se enfoca en escuchar primero y luego construir un plan que se ajuste a tus metas, plazos y nivel de comodidad.",
+      "storyBody": "Llegué a Canadá desde Venezuela para comenzar de nuevo. Sé lo abrumador que es comprar tu primera casa aquí: demasiada información y nadie que te diga por dónde empezar. Por eso, antes de ver una sola casa, revisamos juntos tu situación: estatus, crédito, ingresos y cuánto puedes pagar. Si hoy no calificas, armamos un plan para lograrlo.",
       "valuesEyebrow": "Cómo Trabajamos",
       "valuesTitle": "Principios Que Guían a Cada Cliente",
       "values": [
         "Comunicación clara en cada etapa del proceso",
         "Conocimiento del mercado local en comunidades clave del GTA",
         "Apoyo bilingüe en inglés y español",
-        "Orientación honesta adaptada a sus prioridades"
+        "Orientación honesta adaptada a tus prioridades"
       ],
       "ctaTitle": "¿Listo para Iniciar una Conversación?",
-      "ctaSubtitle": "Reserve una consulta o envíe un mensaje para hablar de su próximo paso."
+      "ctaSubtitle": "Reserva una consulta o envía un mensaje para hablar de tu próximo paso."
     },
     "buy": {
       "metaTitle": "Comprar una Casa en el GTA",
@@ -287,13 +287,18 @@
       "metaDescription": "Solicite una conversación personalizada de mercado sobre el valor de su hogar."
     },
     "resources": {
-      "metaTitle": "Recursos y Guías",
-      "metaDescription": "Guías y recursos descargables para compradores, vendedores e inversionistas del GTA.",
-      "eyebrow": "Recursos",
-      "title": "Guías para Su Próximo Paso",
-      "subtitle": "Recursos prácticos para ayudarle a prepararse para comprar, vender o invertir.",
-      "empty": "Los recursos se publicarán aquí cuando estén disponibles.",
-      "download": "Solicitar Descarga"
+      "metaTitle": "Actualidad",
+      "metaDescription": "Mercado GTA y guías gratis para compradores, vendedores e inversionistas del GTA.",
+      "eyebrow": "Actualidad",
+      "title": "Mercado GTA y Guías Gratis",
+      "subtitle": "Mantente al día con el mercado y prepárate para comprar con recursos prácticos.",
+      "empty": "Pronto publicaremos contenido aquí.",
+      "download": "Descargar",
+      "marketTitle": "Mercado GTA",
+      "marketSubtitle": "El Market Watch mensual (TRREB), explicado en palabras claras.",
+      "guidesTitle": "Guías gratis",
+      "guidesSubtitle": "Guías para primeros compradores en Ontario.",
+      "open": "Ver"
     },
     "testimonials": {
       "metaTitle": "Testimonios de Clientes",
@@ -301,10 +306,10 @@
     },
     "booking": {
       "metaTitle": "Reservar Consulta",
-      "metaDescription": "Programe una consulta con Javier Maldonado para orientación inmobiliaria personalizada en el GTA.",
+      "metaDescription": "Agenda una consulta con Javier Maldonado para recibir orientación inmobiliaria personalizada en el GTA.",
       "eyebrow": "Consulta",
-      "title": "Reserve Su Consulta Privada",
-      "subtitle": "Elija un horario que le funcione. Su cita se confirma cuando Javier o el equipo de la correduría se comunique con usted."
+      "title": "Reserva tu Consulta Privada",
+      "subtitle": "Elige un horario que te funcione. Tu cita se confirma cuando Javier o el equipo de la correduría se comunique contigo."
     },
     "blog": {
       "metaTitle": "Blog Inmobiliario",
@@ -362,7 +367,7 @@
       "sections": [
         {
           "heading": "Información General",
-          "body": "Este sitio web es operado por Javier Maldonado en afiliación con Avila Realty Group Inc., Brokerage. El contenido se proporciona con fines informativos generales y no constituye asesoramiento legal, financiero o fiscal."
+          "body": "Este sitio web es operado por Javier Maldonado. El contenido se proporciona con fines informativos generales y no constituye asesoramiento legal, financiero o fiscal."
         },
         {
           "heading": "Estimaciones de Calculadoras",
@@ -388,6 +393,60 @@
       "empty": "Próximamente.",
       "cta": "Reservar consulta",
       "back": "Todos los servicios"
+    },
+    "disclaimer": {
+      "metaTitle": "Aviso legal",
+      "metaDescription": "Aviso legal de Javier Maldonado Real Estate.",
+      "eyebrow": "Legal",
+      "title": "Aviso legal",
+      "subtitle": "Información importante sobre el contenido de este sitio web.",
+      "sections": [
+        {
+          "heading": "Información general",
+          "body": "La información de este sitio web se proporciona únicamente con fines informativos generales. Se considera que la información de las propiedades es precisa, pero no está garantizada y debe verificarse de forma independiente antes de basarte en ella."
+        },
+        {
+          "heading": "Datos del mercado y calculadoras",
+          "body": "Los datos, precios y tendencias del mercado describen el mercado pasado y actual; no son una promesa de resultados futuros. Los resultados de las calculadoras hipotecarias son solo estimaciones, basadas en los números que ingresas, y no constituyen una aprobación hipotecaria ni un compromiso de préstamo."
+        },
+        {
+          "heading": "Comisiones y honorarios",
+          "body": "Las comisiones y los honorarios inmobiliarios no los fija ninguna junta, asociación ni sistema MLS®."
+        },
+        {
+          "heading": "Representación existente",
+          "body": "Este sitio web no pretende solicitar propiedades que se encuentren actualmente listadas para la venta o el alquiler, ni compradores, vendedores, arrendadores o inquilinos que ya tengan un acuerdo de representación por escrito con otra correduría."
+        },
+        {
+          "heading": "No es asesoramiento profesional",
+          "body": "Nada de lo contenido en este sitio web constituye asesoramiento financiero, hipotecario, fiscal o legal. Para recibir asesoría sobre tu situación, consulta con un profesional calificado."
+        }
+      ]
+    },
+    "accessibility": {
+      "metaTitle": "Accesibilidad",
+      "metaDescription": "Declaración de accesibilidad de javiermaldonado.ca.",
+      "eyebrow": "Legal",
+      "title": "Accesibilidad",
+      "subtitle": "Nuestro compromiso con un sitio web que todos puedan usar.",
+      "sections": [
+        {
+          "heading": "Nuestro objetivo",
+          "body": "Queremos que todas las personas puedan usar este sitio web, incluidas las que utilizan lectores de pantalla, navegación por teclado u otra tecnología de apoyo. Nuestro objetivo es cumplir con las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, nivel AA."
+        },
+        {
+          "heading": "Lo que hacemos",
+          "body": "Texto claro y legible con buen contraste de color. Textos alternativos para las imágenes importantes. Páginas que se pueden recorrer con el teclado. Formularios con etiquetas claras."
+        },
+        {
+          "heading": "Si tienes dificultades para usar este sitio web",
+          "body": "Llama al 647-638-4303 o escribe a jamaldonado@live.ca y cuéntanos qué necesitas. Te ayudaremos directamente, por ejemplo enviándote la información de otra forma o por teléfono."
+        },
+        {
+          "heading": "Comentarios",
+          "body": "Si encuentras un problema de accesibilidad en este sitio web, avísanos para que podamos corregirlo."
+        }
+      ]
     }
   }
 }

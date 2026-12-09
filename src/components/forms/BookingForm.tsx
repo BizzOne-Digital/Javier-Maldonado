@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -10,18 +10,36 @@ import { useLabels } from "@/lib/labels";
 import { Button } from "@/components/ui/Button";
 import { GradientCard } from "@/components/ui/GradientCard";
 import { cn } from "@/lib/utils";
+import { GOOGLE_CALENDAR_URL } from "@/lib/home-copy";
 
-const bookingSchema = z.object({
-  name: z.string().min(2),
-  email: z.string().email(),
-  phone: z.string().min(7),
-  consultationType: z.enum(["buying", "selling", "investing", "general"]),
-  preferredDate: z.string().min(1),
-  preferredTime: z.string().min(1),
-  message: z.string().optional(),
-});
+const MESSAGES = {
+  en: {
+    name: "Please enter your full name.",
+    email: "Please enter a valid email address.",
+    phone: "Please enter a valid phone number.",
+    required: "This field is required.",
+  },
+  es: {
+    name: "Por favor escribe tu nombre completo.",
+    email: "Por favor escribe un correo electrónico válido.",
+    phone: "Por favor escribe un número de teléfono válido.",
+    required: "Este campo es obligatorio.",
+  },
+} as const;
 
-type BookingFormData = z.infer<typeof bookingSchema>;
+function makeSchema(m: (typeof MESSAGES)["en"] | (typeof MESSAGES)["es"]) {
+  return z.object({
+    name: z.string({ error: m.name }).trim().min(2, m.name),
+    email: z.string({ error: m.email }).trim().email(m.email),
+    phone: z.string({ error: m.phone }).trim().min(7, m.phone),
+    consultationType: z.enum(["buying", "selling", "investing", "general"], { error: m.required }),
+    preferredDate: z.string({ error: m.required }).min(1, m.required),
+    preferredTime: z.string({ error: m.required }).min(1, m.required),
+    message: z.string().optional(),
+  });
+}
+
+type BookingFormData = z.infer<ReturnType<typeof makeSchema>>;
 
 const STEPS = ["contact", "details", "confirm"] as const;
 
@@ -34,6 +52,11 @@ export function BookingForm({ className }: BookingFormProps) {
   const t = useLabels(locale as "en" | "es");
   const [step, setStep] = useState(0);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
+
+  const bookingSchema = useMemo(
+    () => makeSchema(locale === "es" ? MESSAGES.es : MESSAGES.en),
+    [locale]
+  );
 
   const form = useForm<BookingFormData>({
     resolver: zodResolver(bookingSchema),
@@ -177,7 +200,7 @@ export function BookingForm({ className }: BookingFormProps) {
               className="space-y-4 text-slate"
             >
               <p className="text-lg font-display text-midnight">
-                {locale === "es" ? "Revise su solicitud" : "Review your request"}
+                {locale === "es" ? "Revisa tu solicitud" : "Review your request"}
               </p>
               <dl className="space-y-2 text-sm">
                 <div className="flex justify-between border-b border-champagne/20 py-2">
@@ -193,7 +216,24 @@ export function BookingForm({ className }: BookingFormProps) {
                   <dd className="font-medium">{form.watch("preferredDate")}</dd>
                 </div>
               </dl>
-              {status === "success" && <p className="text-lake">{t("forms.success")}</p>}
+              {status === "success" && (
+                <div className="space-y-3">
+                  <p className="text-lake">{t("forms.success")}</p>
+                  <p>
+                    {locale === "es"
+                      ? "Para elegir una fecha y hora en el calendario de Javier, usa este enlace:"
+                      : "To pick a date and time on Javier's calendar, use this link:"}
+                  </p>
+                  <a
+                    href={GOOGLE_CALENDAR_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex rounded-xl bg-midnight px-5 py-3 text-sm font-semibold text-white hover:bg-midnight/90"
+                  >
+                    {locale === "es" ? "Elegir horario en Google Calendar" : "Choose a time on Google Calendar"}
+                  </a>
+                </div>
+              )}
               {status === "error" && <p className="text-copper">{t("forms.error")}</p>}
             </motion.div>
           )}

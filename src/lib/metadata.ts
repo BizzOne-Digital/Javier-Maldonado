@@ -22,7 +22,8 @@ export function createPageMetadata({
   const url = `${siteConfig.domain}/${locale}${normalizedPath === "/" ? "" : normalizedPath}`;
 
   return {
-    title: `${title} | ${siteConfig.title}`,
+    // The root layout title template appends the site name once.
+    title,
     description,
     ...(noIndex ? { robots: { index: false, follow: false } } : {}),
     openGraph: {

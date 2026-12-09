@@ -84,7 +84,7 @@ export async function getPublishedResources() {
   try {
     await connectDB();
     const resources = await Resource.find({ published: true })
-      .select("-fileUrl -publicId")
+      .select("-publicId")
       .sort({ createdAt: -1 })
       .lean();
     return JSON.parse(JSON.stringify(resources));
