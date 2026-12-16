@@ -7,6 +7,7 @@ export const UPLOAD_FOLDERS: UploadFolder[] = [
   "gallery",
   "pages",
   "misc",
+  "resources",
 ];
 
 export const ALLOWED_IMAGE_MIMES = new Set([
@@ -16,6 +17,9 @@ export const ALLOWED_IMAGE_MIMES = new Set([
   "image/gif",
 ]);
 
+/** Admin file uploads (guides, Market Watch): images plus PDF. */
+export const ALLOWED_FILE_MIMES = new Set([...ALLOWED_IMAGE_MIMES, "application/pdf"]);
+
 export const MAX_UPLOAD_BYTES = 8 * 1024 * 1024;
 
 const MIME_TO_EXT: Record<string, string> = {
@@ -23,6 +27,7 @@ const MIME_TO_EXT: Record<string, string> = {
   "image/png": "png",
   "image/webp": "webp",
   "image/gif": "gif",
+  "application/pdf": "pdf",
 };
 
 export function isUploadFolder(value: string): value is UploadFolder {
@@ -114,6 +119,17 @@ export function validateImageFile(file: File): string | null {
   }
   if (file.size > MAX_UPLOAD_BYTES) {
     return "Image must be 8MB or smaller";
+  }
+  return null;
+}
+
+/** Validates an admin upload (image or PDF). Returns an error message or null. */
+export function validateAdminFile(file: File): string | null {
+  if (!ALLOWED_FILE_MIMES.has(file.type)) {
+    return "Only PDF, JPEG, PNG, WebP and GIF files are allowed";
+  }
+  if (file.size > MAX_UPLOAD_BYTES) {
+    return "File must be 8MB or smaller";
   }
   return null;
 }

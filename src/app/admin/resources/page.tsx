@@ -15,6 +15,7 @@ interface Resource {
   publicId?: string;
   published: boolean;
   category?: "market" | "guide";
+  isDefaultGuide?: boolean;
   image?: string;
   en?: { title?: string; description?: string };
   es?: { title?: string; description?: string };
@@ -23,6 +24,7 @@ interface Resource {
 const emptyForm = {
   category: "guide" as "market" | "guide",
   image: "",
+  isDefaultGuide: false,
   title: "",
   description: "",
   titleEs: "",
@@ -41,6 +43,7 @@ export default function AdminResourcesPage() {
   const [saving, setSaving] = useState(false);
   const [uploading, setUploading] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+  const coverRef = useRef<HTMLInputElement>(null);
 
   const load = useCallback(() => {
     setLoading(true);
@@ -66,6 +69,7 @@ export default function AdminResourcesPage() {
     setForm({
       category: resource.category || "guide",
       image: resource.image || "",
+      isDefaultGuide: Boolean(resource.isDefaultGuide),
       title: resource.en?.title || "",
       description: resource.en?.description || "",
       titleEs: resource.es?.title || "",
@@ -88,7 +92,7 @@ export default function AdminResourcesPage() {
     if (!file) return;
 
     setUploading(true);
-    const res = await uploadFile(file, "javiermaldonado/resources");
+    const res = await uploadFile(file, "resources");
     setUploading(false);
 
     if (res.success) {
@@ -97,6 +101,19 @@ export default function AdminResourcesPage() {
         fileUrl: res.data?.url || res.url || "",
         publicId: res.data?.publicId || res.filename || "",
       });
+    } else {
+      alert(res.error || "Upload failed");
+    }
+  };
+
+  const handleCoverUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    setUploading(true);
+    const res = await uploadFile(file, "resources");
+    setUploading(false);
+    if (res.success) {
+      setForm((f) => ({ ...f, image: res.data?.url || res.url || "" }));
     } else {
       alert(res.error || "Upload failed");
     }
@@ -117,6 +134,7 @@ export default function AdminResourcesPage() {
       published: form.published,
       category: form.category,
       image: form.image || undefined,
+      isDefaultGuide: form.category === "guide" ? form.isDefaultGuide : false,
       en: { title: form.title, description: form.description },
       es: { title: form.titleEs, description: form.descriptionEs },
     };
@@ -169,7 +187,7 @@ export default function AdminResourcesPage() {
             key: "category",
             header: "Section",
             render: (row) =>
-              (row as unknown as Resource).category === "market" ? "Mercado GTA / GTA Market" : "Guías gratis / Free Guides",
+              (row as unknown as Resource).category === "market" ? "Mercado GTA" : "Guías gratis",
           },
           {
             key: "fileUrl",
@@ -225,8 +243,8 @@ export default function AdminResourcesPage() {
           <div>
             <label className={labelClass}>Section (ACTUALIDAD)</label>
             <select className={inputClass} value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value as "market" | "guide" })}>
-              <option value="market">Mercado GTA / GTA Market (monthly Market Watch)</option>
-              <option value="guide">Guías gratis / Free Guides (first-time buyers)</option>
+              <option value="market">Mercado GTA</option>
+              <option value="guide">Guías gratis</option>
             </select>
           </div>
           <div>
@@ -246,8 +264,27 @@ export default function AdminResourcesPage() {
             <textarea className={inputClass} rows={3} value={form.descriptionEs} onChange={(e) => setForm({ ...form, descriptionEs: e.target.value })} />
           </div>
           <div>
-            <label className={labelClass}>Cover image URL (optional, e.g. the infographic preview)</label>
-            <input className={inputClass} value={form.image} onChange={(e) => setForm({ ...form, image: e.target.value })} placeholder="https://..." />
+            <label className={labelClass}>Cover image (optional)</label>
+            <div className="flex items-center gap-3">
+              <input
+                ref={coverRef}
+                type="file"
+                accept="image/*"
+                className="hidden"
+                onChange={handleCoverUpload}
+              />
+              <button
+                type="button"
+                onClick={() => coverRef.current?.click()}
+                disabled={uploading}
+                className="flex items-center gap-2 px-4 py-2 rounded-lg border border-lake/40 text-lake text-sm hover:bg-lake/5 disabled:opacity-50"
+              >
+                <Upload className="w-4 h-4" />
+                {uploading ? "Uploading…" : "Upload cover"}
+              </button>
+              {form.image && <span className="text-xs text-midnight/50">Cover attached</span>}
+            </div>
+            <input className={inputClass + " mt-2"} value={form.image} onChange={(e) => setForm({ ...form, image: e.target.value })} placeholder="Or paste an image URL" />
           </div>
           <div>
             <label className={labelClass}>File (PDF or image)</label>
@@ -278,6 +315,12 @@ export default function AdminResourcesPage() {
             <label className={labelClass}>Or File URL</label>
             <input className={inputClass} value={form.fileUrl} onChange={(e) => setForm({ ...form, fileUrl: e.target.value })} placeholder="https://..." />
           </div>
+          {form.category === "guide" && (
+            <label className="flex items-center gap-2 text-sm">
+              <input type="checkbox" className={checkboxClass} checked={form.isDefaultGuide} onChange={(e) => setForm({ ...form, isDefaultGuide: e.target.checked })} />
+              Send this guide from the home-page form (current campaign guide)
+            </label>
+          )}
           <label className="flex items-center gap-2 text-sm">
             <input type="checkbox" className={checkboxClass} checked={form.published} onChange={(e) => setForm({ ...form, published: e.target.checked })} />
             Published

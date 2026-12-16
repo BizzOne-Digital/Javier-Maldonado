@@ -80,14 +80,17 @@ export async function getPublishedTeam() {
   }
 }
 
-export async function getPublishedResources() {
+export async function getPublishedResources(): Promise<ResourceListItem[]> {
   try {
     await connectDB();
     const resources = await Resource.find({ published: true })
       .select("-publicId")
       .sort({ createdAt: -1 })
       .lean();
-    return JSON.parse(JSON.stringify(resources));
+    const list = JSON.parse(JSON.stringify(resources)) as ResourceListItem[];
+    // Guides are only delivered by email after the lead form: never expose their file link.
+    for (const r of list) if (r.category === "guide" || !r.category) delete r.fileUrl;
+    return list;
   } catch {
     return [];
   }
@@ -124,4 +127,15 @@ export async function getServiceBySlug(slug: string) {
   } catch {
     return null;
   }
+}
+
+export interface ResourceListItem {
+  _id: string;
+  slug: string;
+  fileUrl?: string;
+  image?: string;
+  category?: "market" | "guide";
+  createdAt?: string;
+  en: { title: string; description: string };
+  es: { title: string; description: string };
 }

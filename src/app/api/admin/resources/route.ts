@@ -36,6 +36,7 @@ export async function POST(req: Request) {
       return apiError("A resource with this slug already exists", 409);
     }
 
+    if (data.isDefaultGuide) await Resource.updateMany({}, { isDefaultGuide: false });
     const resource = await Resource.create({ ...data, slug });
     revalidateSite();
     return apiSuccess(resource, 201);

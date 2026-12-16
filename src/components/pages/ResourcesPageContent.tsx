@@ -7,7 +7,9 @@ import { ContentImage } from "@/components/ui/ContentImage";
 import { PageHero } from "@/components/ui/PageHero";
 import { PageTransition } from "@/components/ui/PageTransition";
 import { GradientCard } from "@/components/ui/GradientCard";
-import { LeadForm } from "@/components/forms/LeadForm";
+import { GuideRequestForm } from "@/components/forms/GuideRequestForm";
+import { FaqBlock } from "@/components/seo/FaqBlock";
+import { Link } from "@/i18n/routing";
 
 interface ResourceItem {
   _id: string;
@@ -15,6 +17,7 @@ interface ResourceItem {
   fileUrl?: string;
   image?: string;
   category?: "market" | "guide";
+  createdAt?: string;
   en: { title: string; description: string };
   es: { title: string; description: string };
 }
@@ -29,10 +32,12 @@ function ResourceGrid({
   items,
   locale,
   actionLabel,
+  byEmail = false,
 }: {
   items: ResourceItem[];
   locale: string;
   actionLabel: string;
+  byEmail?: boolean;
 }) {
   return (
     <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -68,7 +73,16 @@ function ResourceGrid({
               )}
               <h3 className="mb-2 font-display text-xl text-midnight">{content.title}</h3>
               <p className="mb-4 text-base text-slate/80">{content.description}</p>
-              {resource.fileUrl && (
+              {byEmail ? (
+                <details className="group">
+                  <summary className="cursor-pointer font-label text-sm font-bold uppercase tracking-wider text-copper hover:text-lake">
+                    {actionLabel}
+                  </summary>
+                  <div className="mt-4">
+                    <GuideRequestForm resourceSlug={resource.slug} source={`guide-${resource.slug}`} />
+                  </div>
+                </details>
+              ) : resource.fileUrl && (
                 <a
                   href={resource.fileUrl}
                   target="_blank"
@@ -89,6 +103,19 @@ function ResourceGrid({
 export function ResourcesPageContent({ resources }: ResourcesPageContentProps) {
   const locale = useLocale();
   const t = useTranslations("pages.resources");
+
+  const articleLd = {
+    "@context": "https://schema.org",
+    "@graph": resources.map((r) => ({
+      "@type": "Article",
+      headline: (locale === "es" ? r.es?.title : r.en?.title) || r.en?.title || r.slug,
+      description: (locale === "es" ? r.es?.description : r.en?.description) || r.en?.description || "",
+      inLanguage: locale,
+      ...(r.createdAt ? { datePublished: r.createdAt } : {}),
+      author: { "@type": "Person", name: "Javier Maldonado" },
+      publisher: { "@type": "Organization", name: "Javier Maldonado Real Estate" },
+    })),
+  };
 
   const market = resources.filter((r) => r.category === "market");
   const guides = resources.filter((r) => r.category !== "market");
@@ -116,16 +143,19 @@ export function ResourcesPageContent({ resources }: ResourcesPageContentProps) {
           {guides.length === 0 ? (
             <p className="py-8 text-lg text-slate/70">{t("empty")}</p>
           ) : (
-            <ResourceGrid items={guides} locale={locale} actionLabel={t("download")} />
+            <ResourceGrid items={guides} locale={locale} actionLabel={t("receive")} byEmail />
           )}
 
-          <div className="mx-auto mt-16 max-w-xl">
-            <GradientCard tilt={false}>
-              <LeadForm source="resources-page" />
-            </GradientCard>
-          </div>
+          <p className="mt-12 text-base text-midnight/90">
+            {t("related")}{" "}
+            <Link href="/services" className="font-bold text-copper underline">{t("relatedServices")}</Link>
+            {" · "}
+            <Link href="/contact" className="font-bold text-copper underline">{t("relatedContact")}</Link>
+          </p>
         </div>
       </section>
+      <FaqBlock />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
     </PageTransition>
   );
 }

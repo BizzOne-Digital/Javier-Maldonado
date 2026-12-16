@@ -1,6 +1,6 @@
 import mongoose, { Schema, Document, Model } from "mongoose";
 
-export type UploadFolder = "products" | "gallery" | "pages" | "misc";
+export type UploadFolder = "products" | "gallery" | "pages" | "misc" | "resources";
 
 export interface IStoredUpload extends Document {
   folder: UploadFolder;
@@ -17,7 +17,7 @@ const StoredUploadSchema = new Schema<IStoredUpload>(
     folder: {
       type: String,
       required: true,
-      enum: ["products", "gallery", "pages", "misc"],
+      enum: ["products", "gallery", "pages", "misc", "resources"],
     },
     filename: { type: String, required: true },
     mimeType: { type: String, required: true },

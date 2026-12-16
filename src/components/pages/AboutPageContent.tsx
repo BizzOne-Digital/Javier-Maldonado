@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Check } from "lucide-react";
 import { ContentImage as Image } from "@/components/ui/ContentImage";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { useSiteConfig, useSiteImages } from "@/lib/site-context";
 import { PageHero } from "@/components/ui/PageHero";
 import { PageTransition } from "@/components/ui/PageTransition";
@@ -15,6 +15,7 @@ export function AboutPageContent() {
   const siteConfig = useSiteConfig();
   const images = useSiteImages();
   const t = useTranslations("pages.about");
+  const locale = useLocale();
   const values = t.raw("values") as string[];
 
   return (
@@ -45,7 +46,7 @@ export function AboutPageContent() {
                   src={images.aboutImage}
                   alt={siteConfig.name}
                   fill
-                  className="object-cover"
+                  className="object-cover object-center"
                   sizes="(min-width: 1024px) 50vw, 100vw"
                 />
               ) : (
@@ -96,7 +97,7 @@ export function AboutPageContent() {
               <ArrowRight className="h-4 w-4" />
             </Button>
             <Button href="/contact" variant="outline" size="lg">
-              Contact
+              {locale === "es" ? "Contacto" : "Contact"}
             </Button>
           </div>
         </div>

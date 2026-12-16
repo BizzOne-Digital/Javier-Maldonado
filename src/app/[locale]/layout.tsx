@@ -20,6 +20,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MobileCTA } from "@/components/layout/MobileCTA";
 import { RealEstateAgentJsonLd } from "@/components/seo/JsonLd";
+import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 
 const leagueSpartan = League_Spartan({
   subsets: ["latin"],
@@ -107,6 +108,7 @@ export default async function LocaleLayout({
       <NextIntlClientProvider messages={messages}>
         <SiteContextProvider value={{ siteConfig, labelOverrides, images }}>
         <RealEstateAgentJsonLd config={siteConfig} />
+        <BreadcrumbJsonLd />
         <Providers>
           <>
             <a href="#main" className="skip-link">

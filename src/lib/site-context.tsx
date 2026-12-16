@@ -14,7 +14,15 @@ export interface SiteContextValue {
 const fallback: SiteContextValue = {
   siteConfig: { ...defaultConfig, serviceAreas: [...defaultConfig.serviceAreas] },
   labelOverrides: { en: {}, es: {} },
-  images: { logo: "/logo-horizontal.svg", heroBackground: "/hero.jpg", aboutImage: "" },
+  images: {
+    logo: "/logo-horizontal.svg",
+    heroBackground: "/hero.jpg",
+    aboutImage: "/about-javier.jpg",
+    buyImage: "/photo-buying-agent.jpg",
+    sellImage: "",
+    rentImage: "/photo-rental.jpg",
+    investImage: "",
+  },
 };
 
 const SiteContext = createContext<SiteContextValue>(fallback);

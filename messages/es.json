@@ -298,7 +298,11 @@
       "marketSubtitle": "El Market Watch mensual (TRREB), explicado en palabras claras.",
       "guidesTitle": "Guías gratis",
       "guidesSubtitle": "Guías para primeros compradores en Ontario.",
-      "open": "Ver"
+      "open": "Ver",
+      "receive": "Recibir por correo",
+      "related": "Relacionado:",
+      "relatedServices": "Mis servicios",
+      "relatedContact": "Contacto"
     },
     "testimonials": {
       "metaTitle": "Testimonios de Clientes",
@@ -445,6 +449,47 @@
         {
           "heading": "Comentarios",
           "body": "Si encuentras un problema de accesibilidad en este sitio web, avísanos para que podamos corregirlo."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "heading": "¿Eres un realtor que habla español en Mississauga?",
+          "body": "Sí. Soy Javier Maldonado, REALTOR® en Ontario, y trabajo en español e inglés con familias en Mississauga, Brampton, Etobicoke, Milton, Oakville y Toronto. Mi enfoque principal es ayudar a compradores de primera casa."
+        },
+        {
+          "heading": "¿Por dónde empiezo si quiero comprar mi primera casa en Canadá?",
+          "body": "Empezamos revisando tu situación completa: estatus, crédito, ingresos y cuánto puedes pagar con comodidad. Con eso claro, buscamos casa. Si hoy no calificas, armamos un plan para llegar ahí."
+        },
+        {
+          "heading": "¿Cuánto necesito de enganche para mi primera casa?",
+          "body": "En muchos casos se puede empezar con el 5% de enganche. El monto exacto depende del precio de la casa y de tu situación. Lo revisamos juntos con números reales antes de buscar."
+        },
+        {
+          "heading": "¿Qué crédito necesito para comprar o rentar?",
+          "body": "Para rentar, la meta es un crédito de 680 o más, con carta de empleo, talones de pago e identificación válida. Para comprar, revisamos tu crédito y tu ingreso juntos y te digo con honestidad dónde estás parado."
+        },
+        {
+          "heading": "¿Cuánto de mi ingreso debería ir a la vivienda?",
+          "body": "Como guía, el 30% del ingreso familiar es lo ideal y el 35% es el máximo práctico, contando renta o hipoteca más servicios. Es una guía para tu presupuesto, para que la casa no te ahogue."
+        },
+        {
+          "heading": "¿Me ayudas si todavía no califico para una hipoteca?",
+          "body": "Sí. Si hoy no calificas, no te dejo solo: armamos un plan con pasos claros — crédito, ahorro, documentos — para que califiques cuando estés listo."
+        },
+        {
+          "heading": "¿También ayudas a rentar una casa o apartamento?",
+          "body": "Sí. Trabajo rentas en Peel y el GTA. Para avanzar necesito ver que calificas: crédito sobre 680, carta de empleo, talones de pago e identificación. Así no perdemos tiempo ninguno de los dos."
+        },
+        {
+          "heading": "¿Cuánto vale mi casa?",
+          "body": "Déjame los datos de tu propiedad en la forma \"¿Cuánto vale tu casa?\" y te preparo una estimación personalizada, sin compromiso. No es un número automático: lo reviso yo y te contacto."
+        },
+        {
+          "heading": "¿Cómo agendo una llamada contigo?",
+          "body": "Desde la página de contacto puedes reservar una llamada. O escríbeme al 647-638-4303 y lo vemos juntos."
         }
       ]
     }

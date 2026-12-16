@@ -83,13 +83,12 @@ const es = {
   },
   calculators: {
     h2: "Conoce tus números antes de comprar.",
-    subtitle: "Cinco herramientas, un resultado claro en cada una.",
+    subtitle: "Cuatro calculadoras, un resultado claro en cada una.",
     items: [
       { href: "/calculators/mortgage", title: "Calculadora hipotecaria", desc: "Estima tu pago mensual." },
       { href: "/calculators/purchase", title: "Calculadora de compra", desc: "Mira el dinero total que necesitas al cierre." },
       { href: "/calculators/cmhc", title: "Seguro CMHC", desc: "Estima tu prima de seguro." },
       { href: "/calculators/land-transfer-tax", title: "Impuesto de transferencia", desc: "Ontario y Toronto, calculado por ti." },
-      { href: "/calculators/home-worth", title: "Valor de tu hogar", desc: "Solicita una valoración personalizada." },
     ],
     footnote:
       "¿No sabes cómo leer los resultados? Agenda una llamada gratis y los revisamos juntos.",
@@ -233,13 +232,12 @@ const en: typeof es = {
   },
   calculators: {
     h2: "Know Your Numbers Before You Buy.",
-    subtitle: "Five tools, one clear result in each.",
+    subtitle: "Four calculators, one clear result in each.",
     items: [
       { href: "/calculators/mortgage", title: "Mortgage Calculator", desc: "Estimate your monthly payment." },
       { href: "/calculators/purchase", title: "Purchase Calculator", desc: "See the total cash you need at closing." },
       { href: "/calculators/cmhc", title: "CMHC Insurance", desc: "Estimate your insurance premium." },
       { href: "/calculators/land-transfer-tax", title: "Land Transfer Tax", desc: "Ontario and Toronto, calculated for you." },
-      { href: "/calculators/home-worth", title: "Home Worth", desc: "Request a personalized home valuation." },
     ],
     footnote:
       "Not sure how to read the results? Book a free call and we'll go through them together.",

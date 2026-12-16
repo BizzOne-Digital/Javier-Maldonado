@@ -298,7 +298,11 @@
       "marketSubtitle": "The monthly TRREB Market Watch, explained in plain words.",
       "guidesTitle": "Free Guides",
       "guidesSubtitle": "Guides for first-time buyers in Ontario.",
-      "open": "View"
+      "open": "View",
+      "receive": "Get it by email",
+      "related": "Related:",
+      "relatedServices": "My services",
+      "relatedContact": "Contact"
     },
     "testimonials": {
       "metaTitle": "Client Testimonials",
@@ -445,6 +449,47 @@
         {
           "heading": "Feedback",
           "body": "If you find an accessibility problem on this website, please let us know so we can fix it."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "heading": "Are you a Spanish-speaking realtor in Mississauga?",
+          "body": "Yes. I am Javier Maldonado, a REALTOR® in Ontario, and I work in Spanish and English with families in Mississauga, Brampton, Etobicoke, Milton, Oakville and Toronto. My main focus is first-time home buyers."
+        },
+        {
+          "heading": "Where do I start if I want to buy my first home in Canada?",
+          "body": "We start by reviewing your full situation: status, credit, income and what you can comfortably afford. With that clear, we look for a home. If you do not qualify today, we build a plan to get there."
+        },
+        {
+          "heading": "How much down payment do I need for my first home?",
+          "body": "In many cases you can start with a 5% down payment. The exact amount depends on the price of the home and your situation. We review it together with real numbers before we start looking."
+        },
+        {
+          "heading": "What credit do I need to buy or rent?",
+          "body": "To rent, the goal is a credit score of 680 or higher, with an employment letter, pay stubs and valid ID. To buy, we review your credit and income together and I tell you honestly where you stand."
+        },
+        {
+          "heading": "How much of my income should go to housing?",
+          "body": "As a guide, 30% of family income is ideal and 35% is the practical maximum, counting rent or mortgage plus utilities. It is a budget guide, so your home does not squeeze you."
+        },
+        {
+          "heading": "Can you help me if I do not qualify for a mortgage yet?",
+          "body": "Yes. If you do not qualify today, you are not on your own: we build a plan with clear steps — credit, savings, documents — so you qualify when you are ready."
+        },
+        {
+          "heading": "Do you also help with renting a house or apartment?",
+          "body": "Yes. I work rentals in Peel and the GTA. To move forward I need to see that you qualify: credit above 680, employment letter, pay stubs and ID. That way neither of us wastes time."
+        },
+        {
+          "heading": "What is my home worth?",
+          "body": "Leave me your property details in the \"What's your home worth?\" form and I will prepare a personalized estimate, no obligation. It is not an automated number: I review it myself and contact you."
+        },
+        {
+          "heading": "How do I book a call with you?",
+          "body": "You can book a call from the contact page. Or write to me at 647-638-4303 and we will go through it together."
         }
       ]
     }

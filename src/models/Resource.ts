@@ -8,6 +8,8 @@ export interface IResource extends Document {
   published: boolean;
   category: "market" | "guide";
   image?: string;
+  /** Guide sent by the home-page form (only one guide is the default). */
+  isDefaultGuide?: boolean;
   en: { title: string; description: string };
   es: { title: string; description: string };
   createdAt: Date;
@@ -23,6 +25,7 @@ const ResourceSchema = new Schema<IResource>(
     published: { type: Boolean, default: false },
     category: { type: String, enum: ["market", "guide"], default: "guide" },
     image: String,
+    isDefaultGuide: { type: Boolean, default: false },
     en: { title: String, description: String },
     es: { title: String, description: String },
   },

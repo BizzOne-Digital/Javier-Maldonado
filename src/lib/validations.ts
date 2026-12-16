@@ -186,6 +186,7 @@ export const resourceSchema = z.object({
   published: z.boolean().optional().default(false),
   category: z.enum(["market", "guide"]).optional().default("guide"),
   image: z.string().optional(),
+  isDefaultGuide: z.boolean().optional(),
   en: z.object({ title: z.string().optional(), description: z.string().optional() }).optional(),
   es: z.object({ title: z.string().optional(), description: z.string().optional() }).optional(),
 });

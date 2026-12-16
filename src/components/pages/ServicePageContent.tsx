@@ -9,6 +9,11 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GradientCard } from "@/components/ui/GradientCard";
 import { Button } from "@/components/ui/Button";
 import { LeadForm } from "@/components/forms/LeadForm";
+import { ContentImage } from "@/components/ui/ContentImage";
+import { Link } from "@/i18n/routing";
+import { useLocale } from "next-intl";
+import { useSiteImages } from "@/lib/site-context";
+import { useFormsCopy } from "@/lib/forms-copy";
 
 type ServiceKey = "buy" | "sell" | "rent" | "invest";
 
@@ -18,6 +23,10 @@ interface ServicePageContentProps {
 
 export function ServicePageContent({ serviceKey }: ServicePageContentProps) {
   const t = useTranslations(`pages.${serviceKey}`);
+  const images = useSiteImages();
+  const photo = images[`${serviceKey}Image` as "buyImage"];
+  const { c: fc } = useFormsCopy();
+  useLocale();
   const steps = t.raw("steps") as string[];
   const highlights = t.raw("highlights") as string[];
 
@@ -29,6 +38,11 @@ export function ServicePageContent({ serviceKey }: ServicePageContentProps) {
         <div className="mx-auto max-w-7xl px-4 md:px-6">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-start">
             <div>
+              {photo && (
+                <div className="relative mb-10 aspect-[4/3] overflow-hidden rounded-2xl shadow-xl shadow-midnight/10">
+                  <ContentImage src={photo} alt={t("title")} fill className="object-cover" sizes="(min-width: 1024px) 50vw, 100vw" />
+                </div>
+              )}
               <SectionHeading
                 eyebrow={t("approachEyebrow")}
                 title={t("approachTitle")}
@@ -78,6 +92,15 @@ export function ServicePageContent({ serviceKey }: ServicePageContentProps) {
               </ol>
             </GradientCard>
           </div>
+          {serviceKey === "sell" && (
+            <div className="mt-12 rounded-2xl border border-copper/40 bg-white p-6 md:p-8">
+              <h2 className="font-display text-2xl text-midnight">{fc.homeTitle}</h2>
+              <p className="mt-2 text-base text-slate/85">{fc.homeText}</p>
+              <Link href="/home-worth" className="mt-5 inline-flex rounded-md bg-copper px-6 py-3 font-label text-base font-bold text-midnight hover:bg-[#d8b56a]">
+                {fc.homeCta}
+              </Link>
+            </div>
+          )}
         </div>
       </section>
 

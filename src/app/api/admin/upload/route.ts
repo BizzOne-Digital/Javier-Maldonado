@@ -1,11 +1,10 @@
 import { requireAdmin } from "@/lib/admin-auth";
 import { apiError, handleApiError } from "@/lib/api-utils";
-import { uploadImage } from "@/lib/cloudinary";
 import {
   deleteStoredUploadByUrl,
   isUploadFolder,
   saveStoredUpload,
-  validateImageFile,
+  validateAdminFile,
 } from "@/lib/stored-upload";
 import { NextResponse } from "next/server";
 
@@ -26,43 +25,28 @@ export async function POST(req: Request) {
       return apiError("No file provided", 400);
     }
 
-    const imageError = validateImageFile(file);
-    if (!imageError && isUploadFolder(folder)) {
-      const buffer = Buffer.from(await file.arrayBuffer());
-      const saved = await saveStoredUpload({
-        folder,
-        mimeType: file.type,
-        buffer,
-      });
-
-      return NextResponse.json(
-        {
-          success: true,
-          url: saved.url,
-          filename: saved.filename,
-          size: saved.size,
-          folder: saved.folder,
-          data: {
-            url: saved.url,
-            publicId: saved.filename,
-          },
-        },
-        { status: 201 }
-      );
+    const fileError = validateAdminFile(file);
+    if (fileError) {
+      return apiError(fileError, 400);
     }
 
-    if (imageError && file.type.startsWith("image/")) {
-      return apiError(imageError, 400);
-    }
+    // Any folder name from the admin UI is accepted; unknown ones are stored in "misc".
+    const storageFolder = isUploadFolder(folder) ? folder : "misc";
+    const buffer = Buffer.from(await file.arrayBuffer());
+    const saved = await saveStoredUpload({
+      folder: storageFolder,
+      mimeType: file.type,
+      buffer,
+    });
 
-    const result = await uploadImage(file, folder);
     return NextResponse.json(
       {
         success: true,
-        data: result,
-        url: result.url,
-        filename: result.publicId,
-        folder,
+        url: saved.url,
+        filename: saved.filename,
+        size: saved.size,
+        folder: saved.folder,
+        data: { url: saved.url, publicId: saved.filename },
       },
       { status: 201 }
     );

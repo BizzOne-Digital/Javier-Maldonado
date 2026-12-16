@@ -18,7 +18,7 @@ const staticPages = [
   "/calculators/purchase",
   "/calculators/cmhc",
   "/calculators/land-transfer-tax",
-  "/calculators/home-worth",
+  "/home-worth",
   "/resources",
   "/testimonials",
   "/booking",
@@ -26,6 +26,8 @@ const staticPages = [
   "/contact",
   "/privacy",
   "/terms",
+  "/disclaimer",
+  "/accessibility",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

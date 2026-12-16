@@ -10,6 +10,7 @@ import { GradientCard } from "@/components/ui/GradientCard";
 import { Button } from "@/components/ui/Button";
 import { LeadForm } from "@/components/forms/LeadForm";
 import { useLabels } from "@/lib/labels";
+import { FaqBlock } from "@/components/seo/FaqBlock";
 import type { ServiceItem } from "@/lib/data";
 
 function pick(service: ServiceItem, locale: string) {
@@ -66,6 +67,7 @@ export function ServicesIndexContent({ services }: { services: ServiceItem[] }) 
           )}
         </div>
       </section>
+      <FaqBlock />
     </PageTransition>
   );
 }

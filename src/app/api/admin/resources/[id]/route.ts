@@ -39,6 +39,7 @@ export async function PUT(
     const data = resourceSchema.partial().parse(body);
 
     await connectDB();
+    if (data.isDefaultGuide) await Resource.updateMany({ _id: { $ne: id } }, { isDefaultGuide: false });
     const resource = await Resource.findByIdAndUpdate(id, data, {
       new: true,
       runValidators: true,

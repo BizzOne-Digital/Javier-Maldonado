@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Calculator, Home, Landmark, Shield } from "lucide-react";
+import { ArrowRight, Calculator, Landmark, Shield } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/routing";
 import { useSiteConfig } from "@/lib/site-context";
@@ -14,7 +14,6 @@ const calculators = [
   { href: "/calculators/purchase", titleKey: "purchaseTitle", key: "purchaseDesc", icon: Landmark },
   { href: "/calculators/cmhc", titleKey: "cmhcTitle", key: "cmhcDesc", icon: Shield },
   { href: "/calculators/land-transfer-tax", titleKey: "landTransferTitle", key: "landTransferDesc", icon: Landmark },
-  { href: "/calculators/home-worth", titleKey: "homeWorthTitle", key: "homeWorthDesc", icon: Home },
 ] as const;
 
 export function CalculatorsIndexContent() {

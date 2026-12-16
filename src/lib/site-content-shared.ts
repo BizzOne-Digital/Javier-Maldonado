@@ -2,7 +2,11 @@
 export const IMAGE_SLOTS = [
   { key: "logo", label: "Logo", fallback: "/logo-horizontal.svg" },
   { key: "heroBackground", label: "Home hero background", fallback: "/hero.jpg" },
-  { key: "aboutImage", label: "About page image (optional, replaces logo panel)", fallback: "" },
+  { key: "aboutImage", label: "About page photo (portrait 1200x1500)", fallback: "/about-javier.jpg" },
+  { key: "buyImage", label: "Buy page photo (1200x900)", fallback: "/photo-buying-agent.jpg" },
+  { key: "sellImage", label: "Sell page photo (1200x900)", fallback: "" },
+  { key: "rentImage", label: "Rent page photo (1200x900)", fallback: "/photo-rental.jpg" },
+  { key: "investImage", label: "Invest page photo (1200x900)", fallback: "" },
 ] as const;
 export type ImageSlotKey = (typeof IMAGE_SLOTS)[number]["key"];
 export type SiteImages = Record<ImageSlotKey, string>;
