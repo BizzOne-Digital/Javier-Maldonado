@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# client delivery packages (local reference only)
+/paquete-bizzone-*
+/actualizacion-bizzone-*
