@@ -150,9 +150,9 @@ const es = {
       { href: "/terms", label: "Términos de uso" },
       { href: "/accessibility", label: "Accesibilidad" },
     ],
-    license: "Realtor® con licencia en Ontario",
     contact: "Contacto",
-    rights: "© 2026 Javier Maldonado. Todos los derechos reservados.",
+    legalLine:
+      "Licensed Realtor® en Ontario · © 2026 Javier Maldonado. Todos los derechos reservados. Javier Maldonado es agente inmobiliario con licencia de Avila Realty Group Inc., Brokerage. Las comisiones, honorarios y reembolsos inmobiliarios en Ontario no están fijados por ley ni por ninguna junta inmobiliaria.",
   },
 };
 
@@ -299,9 +299,9 @@ const en: typeof es = {
       { href: "/terms", label: "Terms of Use" },
       { href: "/accessibility", label: "Accessibility" },
     ],
-    license: "Licensed Realtor® in Ontario",
     contact: "Contact",
-    rights: "© 2026 Javier Maldonado. All rights reserved.",
+    legalLine:
+      "Licensed Realtor® en Ontario · © 2026 Javier Maldonado. All rights reserved. Javier Maldonado is a licensed Real Estate Salesperson with Avila Realty Group Inc., Brokerage. Commission rates, service fees, and rebates in Ontario are not fixed by law or by any real estate board.",
   },
 };
 
@@ -314,19 +314,27 @@ export const EMAIL = "jamaldonado@live.ca";
 
 export const FOOTER_DISCLAIMER: Record<HomeLocale, string[]> = {
   en: [
-    "Javier Maldonado is a Real Estate Agent with Avila Realty Group Inc., Brokerage.",
     "The information on this website is provided for general informational purposes only. Property information is believed to be accurate but is not guaranteed and should be independently verified. Market data, prices and trends describe the past and present market and are not a promise of future results. Mortgage calculator results are estimates only and are not a mortgage approval or a commitment to lend.",
-    "Real estate commissions and fees are not set by any board, association or MLS®.",
     "This website is not intended to solicit properties currently listed for sale or lease.",
     "Nothing on this website constitutes financial, mortgage, tax, or legal advice.",
   ],
   es: [
-    "Javier Maldonado es agente inmobiliario de Avila Realty Group Inc., Brokerage.",
     "La información de este sitio web se proporciona únicamente con fines informativos generales. Se considera que la información de las propiedades es precisa, pero no está garantizada y debe verificarse de forma independiente. Los datos, precios y tendencias del mercado describen el mercado pasado y actual y no son una promesa de resultados futuros. Los resultados de las calculadoras hipotecarias son solo estimaciones y no constituyen una aprobación hipotecaria ni un compromiso de préstamo.",
-    "Las comisiones y los honorarios inmobiliarios no los fija ninguna junta, asociación ni sistema MLS®.",
     "Este sitio web no pretende solicitar propiedades que se encuentren actualmente listadas para la venta o el alquiler.",
     "Nada de lo contenido en este sitio web constituye asesoramiento financiero, hipotecario, fiscal o legal.",
   ],
+};
+
+export const CALCULATOR_DISCLAIMER: Record<HomeLocale, string> = {
+  es: "Estas calculadoras son solo con fines educativos y no constituyen una aprobación hipotecaria, asesoría financiera ni una garantía de tasas o montos. Las tasas, términos, primas de seguro, impuestos y costos de cierre reales pueden variar según el prestamista, la aseguradora, el municipio y tu situación personal. Confirma siempre las cifras con tu profesional hipotecario, tu abogado y las autoridades correspondientes antes de tomar decisiones.",
+  en: "These calculators are for educational purposes only and are not a mortgage approval, financial advice, or a guarantee of rates or amounts. Actual rates, terms, insurance premiums, taxes and closing costs may vary by lender, insurer, municipality and your personal situation. Always confirm figures with your mortgage professional, your lawyer and the relevant authorities before making decisions.",
+};
+
+export const CALCULATOR_ICONS: Record<string, string> = {
+  mortgage: "/icons/calc-hipotecaria.svg",
+  purchase: "/icons/calc-compra.svg",
+  cmhc: "/icons/calc-cmhc.svg",
+  "land-transfer-tax": "/icons/calc-impuesto.svg",
 };
 
 export const SITE_DISCLAIMER_ES =

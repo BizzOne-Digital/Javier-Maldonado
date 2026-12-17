@@ -20,7 +20,7 @@ export function AreasPageContent() {
       <section className="py-16 md:py-24 bg-ivory">
         <div className="mx-auto max-w-7xl px-4 md:px-6">
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {siteConfig.serviceAreas.map((city, i) => (
+            {Array.from(new Set(["Toronto", ...siteConfig.serviceAreas])).map((city, i) => (
               <motion.div
                 key={city}
                 initial={{ opacity: 0, y: 20 }}

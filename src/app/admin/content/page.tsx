@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import { RotateCcw, Save, Search } from "lucide-react";
 import { adminFetch } from "@/lib/admin-fetch";
 import { useAdminToast } from "@/components/admin/AdminToastProvider";
@@ -236,6 +237,9 @@ export default function AdminContentPage() {
 
   return (
     <div className="space-y-6">
+      <div className="rounded-lg border border-copper/40 bg-copper/10 p-4 text-sm text-midnight">
+        Photos (About, Buy, Sell, Rent, Invest, hero, logo) are managed in <Link href="/admin/settings" className="font-semibold underline">Settings → Site Images</Link>. Service cards and their photos: <Link href="/admin/services" className="font-semibold underline">Services</Link>.
+      </div>
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <h1 className="font-display text-2xl text-midnight">Site Content</h1>

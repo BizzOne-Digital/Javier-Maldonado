@@ -54,6 +54,12 @@ export default function AdminServicesPage() {
     load();
   }, [load]);
 
+  const importDefaults = async () => {
+    const res = await adminFetch<{ created: number }>("/api/admin/services/seed", { method: "POST" });
+    if (res.success) load();
+    else alert(res.error);
+  };
+
   const openCreate = () => {
     setEditing(null);
     setForm(emptyForm);
@@ -130,6 +136,12 @@ export default function AdminServicesPage() {
           <h1 className="font-display text-2xl text-midnight">Services</h1>
           <p className="text-midnight/50 text-sm mt-1">Manage service offerings</p>
         </div>
+        <div className="flex gap-2">
+        {services.length === 0 && !loading && (
+          <button type="button" onClick={importDefaults} className="px-4 py-2 rounded-lg border border-copper text-copper text-sm font-semibold hover:bg-copper/10">
+            Import default services
+          </button>
+        )}
         <button
           type="button"
           onClick={openCreate}
@@ -137,6 +149,7 @@ export default function AdminServicesPage() {
         >
           <Plus className="w-4 h-4" /> Add Service
         </button>
+        </div>
       </div>
 
       <DataTable

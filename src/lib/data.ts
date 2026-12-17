@@ -6,6 +6,7 @@ import TeamMember from "@/models/TeamMember";
 import Resource from "@/models/Resource";
 import Service from "@/models/Service";
 import type { Listing as ListingType } from "@/types/listing";
+import { DEFAULT_SERVICE_ITEMS } from "@/lib/default-services";
 
 export async function getPublishedListings(limit = 100) {
   try {
@@ -109,23 +110,28 @@ export interface ServiceItem {
 export async function getPublishedServices() {
   try {
     await connectDB();
+    // Empty table (never set up): show the default cards until they are imported in Admin.
+    if ((await Service.countDocuments()) === 0) return DEFAULT_SERVICE_ITEMS;
     const services = await Service.find({ published: true })
       .sort({ order: 1, createdAt: -1 })
       .lean();
     return JSON.parse(JSON.stringify(services)) as ServiceItem[];
   } catch {
-    return [] as ServiceItem[];
+    return DEFAULT_SERVICE_ITEMS;
   }
 }
 
 export async function getServiceBySlug(slug: string) {
   try {
     await connectDB();
+    if ((await Service.countDocuments()) === 0) {
+      return DEFAULT_SERVICE_ITEMS.find((d) => d.slug === slug) ?? null;
+    }
     const service = await Service.findOne({ slug, published: true }).lean();
     if (!service) return null;
     return JSON.parse(JSON.stringify(service)) as ServiceItem;
   } catch {
-    return null;
+    return DEFAULT_SERVICE_ITEMS.find((d) => d.slug === slug) ?? null;
   }
 }
 

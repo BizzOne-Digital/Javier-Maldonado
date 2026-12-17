@@ -3,7 +3,7 @@
 import { type ReactNode } from "react";
 import { Printer, RotateCcw } from "lucide-react";
 import { useLocale } from "next-intl";
-import { useSiteConfig } from "@/lib/site-context";
+import { CALCULATOR_DISCLAIMER } from "@/lib/home-copy";
 import { useLabels } from "@/lib/labels";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -27,7 +27,6 @@ export function CalculatorShell({
   onReset,
   className,
 }: CalculatorShellProps) {
-  const siteConfig = useSiteConfig();
   const locale = useLocale();
   const t = useLabels(locale as "en" | "es");
 
@@ -73,7 +72,7 @@ export function CalculatorShell({
           <p className="font-label text-xs uppercase tracking-wider text-slate mb-2">
             {t("calculators_ui.disclaimer")}
           </p>
-          <p className="text-sm text-slate/70 leading-relaxed">{siteConfig.disclaimer}</p>
+          <p className="text-sm text-slate/70 leading-relaxed">{CALCULATOR_DISCLAIMER[locale === "es" ? "es" : "en"]}</p>
         </div>
       </div>
     </div>

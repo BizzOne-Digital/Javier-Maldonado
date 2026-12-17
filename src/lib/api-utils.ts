@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { ZodError } from "zod";
+import { pingIndexNow } from "@/lib/indexnow";
 
 export function apiSuccess<T>(data: T, status = 200) {
   return NextResponse.json({ success: true, data }, { status });
@@ -33,4 +34,5 @@ export function sanitizeInput(obj: Record<string, unknown>) {
 /** Refresh every statically generated public page after an admin change. */
 export function revalidateSite() {
   revalidatePath("/", "layout");
+  void pingIndexNow();
 }

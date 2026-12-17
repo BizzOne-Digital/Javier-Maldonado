@@ -8,7 +8,7 @@ type ContentImageProps = Omit<ImageProps, "src"> & {
 /** Frontend image helper with legacy upload fallback and MongoDB upload support. */
 export function ContentImage({ src, alt, ...props }: ContentImageProps) {
   const resolved = resolveImageSrc(typeof src === "string" ? src : "");
-  const unoptimized = isStoredUploadUrl(resolved) || resolved.endsWith(".svg");
+  const unoptimized = isStoredUploadUrl(resolved) || resolved.endsWith(".svg") || /^https?:\/\//.test(resolved);
 
   return (
     <Image

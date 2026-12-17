@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ContentImage as Image } from "@/components/ui/ContentImage";
 import { useLocale, useTranslations } from "next-intl";
 import { useSiteConfig, useSiteImages } from "@/lib/site-context";
@@ -10,6 +10,15 @@ import { PageTransition } from "@/components/ui/PageTransition";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GradientCard } from "@/components/ui/GradientCard";
 import { Button } from "@/components/ui/Button";
+
+const PRINCIPLE_ICONS = [
+  "/icons/principio-honestidad.svg",
+  "/icons/principio-numeros.svg",
+  "/icons/principio-sin-presion.svg",
+  "/icons/principio-educacion.svg",
+  "/icons/principio-proteccion.svg",
+  "/icons/principio-acompanamiento.svg",
+];
 
 export function AboutPageContent() {
   const siteConfig = useSiteConfig();
@@ -73,11 +82,11 @@ export function AboutPageContent() {
             className="mb-12"
           />
           <div className="grid gap-6 sm:grid-cols-2 max-w-4xl mx-auto">
-            {values.map((value) => (
+            {values.map((value, i) => (
               <GradientCard key={value} tilt={false}>
                 <div className="flex items-start gap-3">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-lake/15 text-lake">
-                    <Check className="h-4 w-4" />
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-midnight">
+                    <Image src={PRINCIPLE_ICONS[i % PRINCIPLE_ICONS.length]} alt="" width={32} height={32} className="h-8 w-8" aria-hidden />
                   </span>
                   <p className="text-slate/85">{value}</p>
                 </div>

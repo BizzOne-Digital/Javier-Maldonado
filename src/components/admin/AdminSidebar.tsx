@@ -27,7 +27,7 @@ const navItems = [
   { href: "/admin/resources", label: "Resources", icon: FolderOpen },
   { href: "/admin/content", label: "Site Content", icon: FileText },
   { href: "/admin/services", label: "Services", icon: Briefcase },
-  { href: "/admin/settings", label: "Settings", icon: Settings },
+  { href: "/admin/settings", label: "Settings & Photos", icon: Settings },
 ];
 
 export function AdminSidebar() {

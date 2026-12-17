@@ -12,10 +12,6 @@ export function RealEstateAgentJsonLd({ config: siteConfig }: { config: SiteConf
     ...Object.values(siteConfig.social),
     ...(GOOGLE_BUSINESS_PROFILE_URL ? [GOOGLE_BUSINESS_PROFILE_URL] : []),
   ].filter(Boolean);
-  const languages = [
-    { "@type": "Language", name: "English", alternateName: "en" },
-    { "@type": "Language", name: "Spanish", alternateName: "es" },
-  ];
   const address = {
     "@type": "PostalAddress",
     streetAddress: siteConfig.address.street,
@@ -40,7 +36,6 @@ export function RealEstateAgentJsonLd({ config: siteConfig }: { config: SiteConf
         address,
         areaServed,
         knowsLanguage: ["en", "es"],
-        availableLanguage: languages,
         sameAs,
         founder: { "@id": `${siteConfig.domain}/#person` },
       },
@@ -54,7 +49,7 @@ export function RealEstateAgentJsonLd({ config: siteConfig }: { config: SiteConf
         url: siteConfig.domain,
         image: `${siteConfig.domain}/about-javier.jpg`,
         knowsLanguage: ["en", "es"],
-        areaServed,
+        knowsAbout: areas.map((a) => `Real estate in ${a}`),
         worksFor: { "@id": `${siteConfig.domain}/#business` },
         sameAs,
       },

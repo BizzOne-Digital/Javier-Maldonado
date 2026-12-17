@@ -1,8 +1,8 @@
 "use client";
 
-import { Calculator } from "lucide-react";
+import { ContentImage } from "@/components/ui/ContentImage";
 import { Link } from "@/i18n/routing";
-import { useHomeCopy } from "@/lib/home-copy";
+import { CALCULATOR_ICONS, useHomeCopy } from "@/lib/home-copy";
 
 export function CalculatorPreview() {
   const c = useHomeCopy().calculators;
@@ -22,7 +22,7 @@ export function CalculatorPreview() {
               href={item.href}
               className="flex h-full flex-col rounded-xl border border-copper/40 bg-white p-4 shadow-sm transition-shadow hover:shadow-lg md:p-6"
             >
-              <Calculator className="h-7 w-7 text-copper" aria-hidden />
+              <ContentImage src={CALCULATOR_ICONS[item.href.split("/").pop() ?? ""]} alt="" width={48} height={48} className="h-12 w-12" aria-hidden />
               <h3 className="mt-3 font-display text-lg font-bold leading-snug text-midnight">
                 {item.title}
               </h3>

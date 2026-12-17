@@ -19,9 +19,9 @@ const fallback: SiteContextValue = {
     heroBackground: "/hero.jpg",
     aboutImage: "/about-javier.jpg",
     buyImage: "/photo-buying-agent.jpg",
-    sellImage: "",
+    sellImage: "/photo-sell-sold.jpg",
     rentImage: "/photo-rental.jpg",
-    investImage: "",
+    investImage: "/photo-invest-condos.jpg",
   },
 };
 

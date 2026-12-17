@@ -46,7 +46,6 @@ export function Footer() {
               height={60}
               className="h-14 w-auto object-contain"
             />
-            <p className="text-base font-semibold text-copper">{c.license}</p>
           </div>
 
           <div>
@@ -107,7 +106,7 @@ export function Footer() {
           {FOOTER_DISCLAIMER[locale].map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <p className="pt-2">{c.rights}</p>
+          <p className="pt-2 font-semibold text-white">{c.legalLine}</p>
         </div>
       </div>
     </footer>
