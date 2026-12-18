@@ -17,6 +17,7 @@ interface Testimonial {
   published: boolean;
   order: number;
   en?: { quote?: string };
+  es?: { quote?: string };
 }
 
 const emptyForm = {
@@ -25,6 +26,7 @@ const emptyForm = {
   rating: "5",
   order: "0",
   quote: "",
+  quoteEs: "",
   featured: false,
   published: false,
 };
@@ -64,6 +66,7 @@ export default function AdminTestimonialsPage() {
       rating: String(item.rating ?? 5),
       order: String(item.order),
       quote: item.en?.quote || "",
+      quoteEs: item.es?.quote || "",
       featured: item.featured,
       published: item.published,
     });
@@ -88,6 +91,7 @@ export default function AdminTestimonialsPage() {
       featured: form.featured,
       published: form.published,
       en: { quote: form.quote },
+      es: { quote: form.quoteEs },
     };
 
     const res = editing
@@ -192,8 +196,12 @@ export default function AdminTestimonialsPage() {
             </div>
           </div>
           <div>
-            <label className={labelClass}>Quote (EN)</label>
+            <label className={labelClass}>Quote (EN) — English version</label>
             <textarea className={inputClass} rows={4} value={form.quote} onChange={(e) => setForm({ ...form, quote: e.target.value })} required />
+          </div>
+          <div>
+            <label className={labelClass}>Quote (ES) — Spanish version</label>
+            <textarea className={inputClass} rows={4} value={form.quoteEs} onChange={(e) => setForm({ ...form, quoteEs: e.target.value })} />
           </div>
           <div className="flex items-center gap-6">
             <label className="flex items-center gap-2 text-sm">

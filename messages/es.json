@@ -18,14 +18,14 @@
   },
   "hero": {
     "eyebrow": "BIENES RAÍCES GTA • GUÍA PERSONALIZADA",
-    "headline": "Su Próximo Paso, Con Confianza.",
-    "subheadline": "Ya sea que esté comprando su primera casa, planificando su próximo movimiento o construyendo un portafolio inmobiliario, reciba orientación clara y personalizada en el Área Metropolitana de Toronto.",
-    "ctaPrimary": "Comience Su Camino Hacia Casa",
+    "headline": "Tu Próximo Paso, Con Confianza.",
+    "subheadline": "Ya sea que estéss comprando tu primera casa, planificando tu próximo movimiento o construyendo un portafolio inmobiliario, recibe orientación clara y personalizada en el Área Metropolitana de Toronto.",
+    "ctaPrimary": "Comienza Tu Camino Hacia Casa",
     "ctaSecondary": "Reservar Consulta",
     "ctaTertiary": "Explorar Propiedades GTA"
   },
   "search": {
-    "title": "¿A dónde le gustaría mudarse?",
+    "title": "¿A dónde te gustaría mudarte?",
     "location": "Ubicación",
     "propertyType": "Tipo de Propiedad",
     "priceRange": "Rango de Precio",
@@ -50,7 +50,7 @@
     "error": "Algo salió mal. Por favor inténtalo de nuevo.",
     "success": "Gracias por contactar a Javier Maldonado Real Estate.",
     "disclaimer": "Los resultados son estimaciones únicamente con fines informativos generales y no constituyen asesoramiento financiero, hipotecario, legal ni fiscal. Las reglas y las tasas pueden cambiar. Confirma todos los montos con profesionales calificados y fuentes oficiales.",
-    "emptyListings": "Nuevas oportunidades están en preparación. Contacte a Javier para propiedades actuales en el GTA.",
+    "emptyListings": "Nuevas oportunidades están en preparación. Contacta a Javier para propiedades actuales en el GTA.",
     "emptyTestimonials": "Las historias de clientes aparecerán aquí cuando se compartan.",
     "bookingNote": "Tu consulta no está confirmada hasta que Javier o el equipo de la correduría se comunique contigo.",
     "homeValueConfirm": "Gracias. Javier revisará la información de la propiedad y se comunicará contigo para hablar de una evaluación personalizada del mercado."
@@ -68,15 +68,15 @@
   },
   "home": {
     "firstTimeBuyer": {
-      "heading": "Su Primera Casa Debería Ser Emocionante—No Abrumadora.",
+      "heading": "Tu Primera Casa Debería Ser Emocionante—No Abrumadora.",
       "cta": "Descargar Guía del Comprador"
     },
     "seller": {
-      "heading": "Conozca la Posición de Su Casa en el Mercado Actual.",
+      "heading": "Conoce la Posición de Tu Casa en el Mercado Actual.",
       "cta": "Estimar el Valor de Mi Casa"
     },
     "finalCta": {
-      "heading": "Planifiquemos Su Próximo Paso."
+      "heading": "Planifiquemos Tu Próximo Paso."
     }
   },
   "contact": {
@@ -107,6 +107,14 @@
         "Protección legal",
         "Acompañamiento hasta la firma y después"
       ],
+      "valueDescs": [
+        "Te digo con claridad qué cabe en tu presupuesto, aunque no sea lo que esperabas escuchar.",
+        "Ves los costos reales desde el principio, sin sorpresas después.",
+        "Tú decides a tu ritmo. Mi trabajo es guiarte, no presionarte.",
+        "Te explico cada paso en español o inglés, con palabras simples.",
+        "Cada oferta y documento se revisa con cuidado antes de que firmes.",
+        "Te acompaño hasta el cierre y después de que recibas tus llaves."
+      ],
       "ctaTitle": "¿Listo para Iniciar una Conversación?",
       "ctaSubtitle": "Reserva una consulta o envía un mensaje para hablar de tu próximo paso."
     },
@@ -114,55 +122,55 @@
       "metaTitle": "Comprar una Casa en el GTA",
       "metaDescription": "Orientación para compradores en el Área Metropolitana de Toronto con conocimiento de vecindarios, visitas y estrategia de ofertas con Javier Maldonado.",
       "eyebrow": "Comprar",
-      "title": "Encuentre la Casa Adecuada con Confianza",
-      "subtitle": "Desde compradores primerizos hasta compradores experimentados, reciba apoyo estructurado en la búsqueda, preparación financiera y cierre.",
+      "title": "Encuentra la Casa Adecuada con Confianza",
+      "subtitle": "Desde compradores primerizos hasta compradores experimentados, recibe apoyo estructurado en la búsqueda, preparación financiera y cierre.",
       "approachEyebrow": "Servicios para Compradores",
-      "approachTitle": "Orientación Basada en Sus Metas",
-      "approachSubtitle": "Comprenda vecindarios, compare propiedades y avance con un plan claro.",
+      "approachTitle": "Orientación Basada en Tus Metas",
+      "approachSubtitle": "Comprende vecindarios, compara propiedades y avanza con un plan claro.",
       "highlights": [
         "Búsqueda de vecindarios y propiedades en áreas de servicio del GTA",
         "Coordinación de visitas y diligencia debida",
         "Estrategia de ofertas y apoyo en negociación",
         "Conexiones con profesionales hipotecarios y legales según sea necesario"
       ],
-      "processTitle": "Su Camino de Compra",
+      "processTitle": "Tu Camino de Compra",
       "steps": [
-        "Discuta su presupuesto, plazo y requisitos esenciales",
-        "Visite propiedades y refine su lista corta",
-        "Prepare y presente una oferta competitiva",
+        "Define tu presupuesto, plazo y requisitos esenciales",
+        "Visita propiedades y afina tu lista corta",
+        "Prepara y presenta una oferta competitiva",
         "Complete condiciones y cierre con confianza"
       ],
       "formEyebrow": "Comenzar",
-      "formTitle": "Cuéntenos Sobre Su Búsqueda",
-      "formSubtitle": "Comparta algunos detalles y Javier se comunicará para discutir los próximos pasos.",
+      "formTitle": "Cuéntanos Sobre Tu Búsqueda",
+      "formSubtitle": "Comparte algunos detalles y Javier se comunicará para discutir los próximos pasos.",
       "ctaPrimary": "Reservar Consulta de Compra",
       "ctaSecondary": "Contactar a Javier"
     },
     "sell": {
-      "metaTitle": "Vender Su Casa en el GTA",
+      "metaTitle": "Vender Tu Casa en el GTA",
       "metaDescription": "Apoyo para vendedores incluyendo conversaciones de precio, preparación de marketing y orientación en negociación con Javier Maldonado.",
       "eyebrow": "Vender",
-      "title": "Posicione Su Casa en el Mercado Actual",
-      "subtitle": "Reciba orientación reflexiva sobre precios, presentación y el proceso de venta desde el listado hasta el cierre.",
+      "title": "Posicione Tu Casa en el Mercado Actual",
+      "subtitle": "Recibe orientación reflexiva sobre precios, presentación y el proceso de venta desde el listado hasta el cierre.",
       "approachEyebrow": "Servicios para Vendedores",
       "approachTitle": "Un Plan Claro para Listar y Vender",
-      "approachSubtitle": "Comprenda sus opciones y prepare su propiedad con intención.",
+      "approachSubtitle": "Comprende tus opciones y prepara tu propiedad con intención.",
       "highlights": [
         "Revisión del mercado y conversación de precios",
         "Preparación del listado y coordinación de marketing",
         "Gestión de visitas y retroalimentación de compradores",
         "Revisión de ofertas y apoyo en negociación"
       ],
-      "processTitle": "Su Camino de Venta",
+      "processTitle": "Tu Camino de Venta",
       "steps": [
         "Revise detalles de la propiedad y contexto del mercado local",
-        "Prepare la casa y lance el listado",
+        "Prepara la casa y lanza el listado",
         "Organice visitas y evalúe el interés",
-        "Negocie ofertas y complete la venta"
+        "Negocia ofertas y completa la venta"
       ],
       "formEyebrow": "Comenzar",
-      "formTitle": "Solicite una Consulta de Venta",
-      "formSubtitle": "Comparta los detalles de su propiedad para iniciar una conversación personalizada.",
+      "formTitle": "Solicita una Consulta de Venta",
+      "formSubtitle": "Comparte los detalles de tu propiedad para iniciar una conversación personalizada.",
       "ctaPrimary": "Reservar Consulta de Venta",
       "ctaSecondary": "Contactar a Javier"
     },
@@ -170,27 +178,27 @@
       "metaTitle": "Alquilar en el GTA",
       "metaDescription": "Apoyo en búsqueda de alquiler para inquilinos en el Área Metropolitana de Toronto con Javier Maldonado.",
       "eyebrow": "Alquilar",
-      "title": "Encuentre un Alquiler que Se Ajuste a Su Estilo de Vida",
-      "subtitle": "Ya sea que se esté reubicando o buscando mejorar, reciba ayuda para navegar opciones y solicitudes de alquiler en el GTA.",
+      "title": "Encuentra un Alquiler que Se Ajuste a Tu Estilo de Vida",
+      "subtitle": "Ya sea que te estés reubicando o buscando mejorar, recibe ayuda para navegar opciones y solicitudes de alquiler en el GTA.",
       "approachEyebrow": "Servicios de Alquiler",
       "approachTitle": "Apoyo para Inquilinos",
-      "approachSubtitle": "Busque eficientemente y comprenda cada paso del proceso de alquiler.",
+      "approachSubtitle": "Busca eficientemente y comprende cada paso del proceso de alquiler.",
       "highlights": [
         "Búsqueda de alquiler en comunidades clave del GTA",
         "Orientación sobre solicitudes y documentación",
         "Coordinación de visitas y seguimiento",
-        "Comunicación clara durante su mudanza"
+        "Comunicación clara durante tu mudanza"
       ],
-      "processTitle": "Su Camino de Alquiler",
+      "processTitle": "Tu Camino de Alquiler",
       "steps": [
         "Defina presupuesto, ubicación y fecha de mudanza",
-        "Visite opciones de alquiler adecuadas",
-        "Prepare y envíe solicitudes",
+        "Visita opciones de alquiler adecuadas",
+        "Prepara y envía solicitudes",
         "Finalice detalles del contrato y múdese"
       ],
       "formEyebrow": "Comenzar",
-      "formTitle": "Comparta Sus Necesidades de Alquiler",
-      "formSubtitle": "Cuéntenos qué busca y nos comunicaremos con usted.",
+      "formTitle": "Comparte Tus Necesidades de Alquiler",
+      "formSubtitle": "Cuéntanos qué buscas y nos comunicaremos contigo.",
       "ctaPrimary": "Reservar Consulta",
       "ctaSecondary": "Contactar a Javier"
     },
@@ -198,8 +206,8 @@
       "metaTitle": "Inversión Inmobiliaria en el GTA",
       "metaDescription": "Orientación sobre propiedades de inversión en el Área Metropolitana de Toronto con contexto de mercado y apoyo en adquisición.",
       "eyebrow": "Invertir",
-      "title": "Construya Su Estrategia Inmobiliaria",
-      "subtitle": "Explore oportunidades de inversión con orientación estructurada sobre contexto de mercado, evaluación de propiedades y próximos pasos.",
+      "title": "Construya Tu Estrategia Inmobiliaria",
+      "subtitle": "Explora oportunidades de inversión con orientación estructurada sobre contexto de mercado, evaluación de propiedades y próximos pasos.",
       "approachEyebrow": "Servicios para Inversionistas",
       "approachTitle": "Planificación Reflexiva de Portafolio",
       "approachSubtitle": "Evalúe oportunidades con claridad antes de comprometer capital.",
@@ -207,31 +215,31 @@
         "Búsqueda y evaluación de propiedades de inversión",
         "Discusión de flujo de caja, financiamiento y estrategia de tenencia",
         "Coordinación para diligencia debida y cierre",
-        "Conversaciones de planificación a largo plazo a medida que evolucionan sus metas"
+        "Conversaciones de planificación a largo plazo a medida que evolucionan tus metas"
       ],
-      "processTitle": "Su Camino de Inversión",
+      "processTitle": "Tu Camino de Inversión",
       "steps": [
         "Aclare metas y criterios de inversión",
         "Revise propiedades adecuadas y datos de mercado",
         "Analice números y opciones de financiamiento",
-        "Adquiera y planifique la propiedad continua"
+        "Adquiere y planifica la propiedad continua"
       ],
       "formEyebrow": "Comenzar",
-      "formTitle": "Discuta Sus Metas de Inversión",
-      "formSubtitle": "Comparta sus objetivos para iniciar una conversación personalizada.",
+      "formTitle": "Discuta Tus Metas de Inversión",
+      "formSubtitle": "Comparte tus objetivos para iniciar una conversación personalizada.",
       "ctaPrimary": "Reservar Consulta de Inversión",
       "ctaSecondary": "Contactar a Javier"
     },
     "listings": {
       "metaTitle": "Propiedades en el GTA",
-      "metaDescription": "Explore propiedades actuales en el Área Metropolitana de Toronto con Javier Maldonado Real Estate.",
+      "metaDescription": "Explora propiedades actuales en el Área Metropolitana de Toronto con Javier Maldonado Real Estate.",
       "eyebrow": "Propiedades",
-      "title": "Explore Propiedades del GTA",
+      "title": "Explora Propiedades del GTA",
       "subtitle": "Navegue hogares disponibles y conéctese con Javier para programar una visita o obtener más información."
     },
     "listingDetail": {
       "metaTitle": "Detalles de la Propiedad",
-      "metaDescription": "Vea detalles de la propiedad, características y solicite una visita con Javier Maldonado.",
+      "metaDescription": "Ve detalles de la propiedad, características y solicita una visita con Javier Maldonado.",
       "features": "Características",
       "details": "Detalles de la Propiedad",
       "propertyType": "Tipo de Propiedad",
@@ -241,7 +249,7 @@
       "parking": "Estacionamiento",
       "mls": "MLS®",
       "notFound": "Propiedad No Encontrada",
-      "notFoundBody": "Esta propiedad puede ya no estar disponible. Explore listados actuales o contacte a Javier para asistencia."
+      "notFoundBody": "Esta propiedad puede ya no estar disponible. Explora listados actuales o contacta a Javier para asistencia."
     },
     "areas": {
       "metaTitle": "Áreas de Servicio del GTA",
@@ -255,18 +263,18 @@
       "metaTitle": "Calculadoras Inmobiliarias",
       "metaDescription": "Herramientas de hipoteca, compra, CMHC, impuesto de transferencia y valor de hogar para compradores y vendedores del GTA.",
       "eyebrow": "Calculadoras",
-      "title": "Planifique con Números Claros",
-      "subtitle": "Explore herramientas interactivas para estimar pagos, costos de cierre y más. Los resultados son solo estimaciones.",
+      "title": "Planifica con Números Claros",
+      "subtitle": "Explora herramientas interactivas para estimar pagos, costos de cierre y más. Los resultados son solo estimaciones.",
       "mortgageTitle": "Calculadora de Hipoteca",
       "purchaseTitle": "Calculadora de Compra",
       "cmhcTitle": "Seguro CMHC",
       "landTransferTitle": "Impuesto de Transferencia",
-      "homeWorthTitle": "Valor de su Hogar",
+      "homeWorthTitle": "Valor de tu Hogar",
       "mortgageDesc": "Estime pagos hipotecarios mensuales y costos totales de mantenimiento.",
       "purchaseDesc": "Revise costos relacionados con la compra en un solo lugar.",
       "cmhcDesc": "Estime primas de seguro hipotecario CMHC.",
       "landTransferDesc": "Calcule estimaciones del impuesto de transferencia de Ontario.",
-      "homeWorthDesc": "Solicite una conversación personalizada sobre el valor de su hogar."
+      "homeWorthDesc": "Solicita una conversación personalizada sobre el valor de tu hogar."
     },
     "mortgageCalc": {
       "metaTitle": "Calculadora de Hipoteca",
@@ -286,7 +294,7 @@
     },
     "homeWorthCalc": {
       "metaTitle": "Solicitud de Valor de Hogar",
-      "metaDescription": "Solicite una conversación personalizada de mercado sobre el valor de su hogar."
+      "metaDescription": "Solicita una conversación personalizada de mercado sobre el valor de tu hogar."
     },
     "resources": {
       "metaTitle": "Actualidad",
@@ -333,7 +341,7 @@
     },
     "team": {
       "metaTitle": "Nuestro Equipo",
-      "metaDescription": "Conozca a los profesionales que apoyan a los clientes de Javier Maldonado Real Estate.",
+      "metaDescription": "Conoce a los profesionales que apoyan a los clientes de Javier Maldonado Real Estate.",
       "eyebrow": "Equipo",
       "title": "Personas Detrás de la Experiencia",
       "subtitle": "Profesionales dedicados comprometidos con un servicio excepcional al cliente.",
@@ -341,26 +349,26 @@
     },
     "contact": {
       "metaTitle": "Contacto",
-      "metaDescription": "Contacte a Javier Maldonado para preguntas inmobiliarias del GTA, visitas y consultas."
+      "metaDescription": "Contacta a Javier Maldonado para preguntas inmobiliarias del GTA, visitas y consultas."
     },
     "privacy": {
       "metaTitle": "Política de Privacidad",
       "metaDescription": "Política de privacidad de Javier Maldonado Real Estate.",
       "eyebrow": "Legal",
       "title": "Política de Privacidad",
-      "subtitle": "Cómo recopilamos, usamos y protegemos su información.",
+      "subtitle": "Cómo recopilamos, usamos y protegemos tu información.",
       "sections": [
         {
           "heading": "Información que Recopilamos",
-          "body": "Cuando envía un formulario, reserva una consulta o nos contacta, podemos recopilar su nombre, correo electrónico, teléfono, detalles de la propiedad y cualquier información que elija proporcionar en su mensaje."
+          "body": "Cuando envías un formulario, reservas una consulta o nos contactas, podemos recopilar tu nombre, correo electrónico, teléfono, detalles de la propiedad y cualquier información que decidas proporcionar en tu mensaje."
         },
         {
           "heading": "Cómo Usamos la Información",
-          "body": "Usamos su información para responder consultas, programar consultas, proporcionar servicios inmobiliarios y mejorar nuestras comunicaciones. No vendemos su información personal."
+          "body": "Usamos tu información para responder consultas, programar consultas, proporcionar servicios inmobiliarios y mejorar nuestras comunicaciones. No vendemos tu información personal."
         },
         {
           "heading": "Contacto",
-          "body": "Para preguntas relacionadas con la privacidad, contacte a Javier Maldonado en jamaldonado@live.ca o llame al +1 (647) 638-4303."
+          "body": "Para preguntas relacionadas con la privacidad, contacta a Javier Maldonado en jamaldonado@live.ca o llama al +1 (647) 638-4303."
         }
       ]
     },
@@ -377,7 +385,7 @@
         },
         {
           "heading": "Estimaciones de Calculadoras",
-          "body": "Los resultados de las calculadoras son solo estimaciones. Las tasas, reglas y tarifas pueden cambiar. Confirme todas las cifras con profesionales calificados y fuentes oficiales antes de tomar decisiones."
+          "body": "Los resultados de las calculadoras son solo estimaciones. Las tasas, reglas y tarifas pueden cambiar. Confirma todas las cifras con profesionales calificados y fuentes oficiales antes de tomar decisiones."
         },
         {
           "heading": "Información de Propiedades",

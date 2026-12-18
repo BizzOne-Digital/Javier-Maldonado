@@ -82,15 +82,13 @@ function ResourceGrid({
                     <GuideRequestForm resourceSlug={resource.slug} source={`guide-${resource.slug}`} />
                   </div>
                 </details>
-              ) : resource.fileUrl && (
-                <a
-                  href={resource.fileUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+              ) : (
+                <Link
+                  href={`/resources/${resource.slug}`}
                   className="font-label text-sm font-bold uppercase tracking-wider text-copper hover:text-lake"
                 >
                   {actionLabel}
-                </a>
+                </Link>
               )}
             </GradientCard>
           </motion.div>

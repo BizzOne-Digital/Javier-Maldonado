@@ -15,11 +15,12 @@ interface EmailOptions {
   to: string;
   subject: string;
   html: string;
+  replyTo?: string;
 }
 
-export async function sendEmail({ to, subject, html }: EmailOptions) {
-  if (!process.env.SMTP_HOST) {
-    console.warn("SMTP not configured, email skipped:", subject);
+export async function sendEmail({ to, subject, html, replyTo }: EmailOptions) {
+  if (!process.env.SMTP_HOST || !process.env.SMTP_USER || !process.env.SMTP_PASS) {
+    console.warn("SMTP not configured (set SMTP_HOST, SMTP_USER, SMTP_PASS), email skipped:", subject);
     return { success: false, error: "SMTP not configured" };
   }
   try {
@@ -28,6 +29,7 @@ export async function sendEmail({ to, subject, html }: EmailOptions) {
       to,
       subject,
       html,
+      replyTo: replyTo || siteConfig.email,
     });
     return { success: true };
   } catch (error) {

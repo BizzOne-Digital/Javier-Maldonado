@@ -301,7 +301,7 @@ const en: typeof es = {
     ],
     contact: "Contact",
     legalLine:
-      "Licensed Realtor® en Ontario · © 2026 Javier Maldonado. All rights reserved. Javier Maldonado is a licensed Real Estate Salesperson with Avila Realty Group Inc., Brokerage. Commission rates, service fees, and rebates in Ontario are not fixed by law or by any real estate board.",
+      "Licensed Realtor® in Ontario · © 2026 Javier Maldonado. All rights reserved. Javier Maldonado is a licensed Real Estate Salesperson with Avila Realty Group Inc., Brokerage. Commission rates, service fees, and rebates in Ontario are not fixed by law or by any real estate board.",
   },
 };
 

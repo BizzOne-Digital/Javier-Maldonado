@@ -135,6 +135,38 @@ export async function getServiceBySlug(slug: string) {
   }
 }
 
+/** One published resource (market update keeps its file link; guides never expose it). */
+export async function getResourceBySlug(slug: string): Promise<ResourceListItem | null> {
+  try {
+    await connectDB();
+    const r = await Resource.findOne({ slug, published: true }).select("-publicId").lean();
+    if (!r) return null;
+    const item = JSON.parse(JSON.stringify(r)) as ResourceListItem;
+    if (item.category === "guide" || !item.category) delete item.fileUrl;
+    return item;
+  } catch {
+    return null;
+  }
+}
+
+/** Title/description of the guide the home form sends (campaign guide, else newest guide). */
+export async function getCampaignGuide(): Promise<{ en: string; es: string } | null> {
+  try {
+    await connectDB();
+    const filter = { published: true, category: { $ne: "market" } } as never;
+    const r =
+      (await Resource.findOne({ published: true, category: { $ne: "market" }, isDefaultGuide: true } as never).lean()) ??
+      (await Resource.findOne(filter).sort({ createdAt: -1 }).lean());
+    if (!r) return null;
+    return {
+      en: r.en?.title || r.es?.title || "",
+      es: r.es?.title || r.en?.title || "",
+    };
+  } catch {
+    return null;
+  }
+}
+
 export interface ResourceListItem {
   _id: string;
   slug: string;

@@ -26,6 +26,7 @@ export function AboutPageContent() {
   const t = useTranslations("pages.about");
   const locale = useLocale();
   const values = t.raw("values") as string[];
+  const valueDescs = t.raw("valueDescs") as string[];
 
   return (
     <PageTransition>
@@ -88,7 +89,10 @@ export function AboutPageContent() {
                   <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-midnight">
                     <Image src={PRINCIPLE_ICONS[i % PRINCIPLE_ICONS.length]} alt="" width={32} height={32} className="h-8 w-8" aria-hidden />
                   </span>
-                  <p className="text-slate/85">{value}</p>
+                  <div>
+                    <p className="font-display text-midnight text-lg">{value}</p>
+                    <p className="mt-1 text-sm text-slate/80 leading-relaxed">{valueDescs[i]}</p>
+                  </div>
                 </div>
               </GradientCard>
             ))}

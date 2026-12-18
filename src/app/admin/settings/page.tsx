@@ -49,6 +49,12 @@ const defaultForm: SettingsForm = {
 export default function AdminSettingsPage() {
   const [form, setForm] = useState<SettingsForm>(defaultForm);
   const [loading, setLoading] = useState(true);
+  const [emailTest, setEmailTest] = useState("");
+  const runEmailTest = async () => {
+    setEmailTest("Sending test email…");
+    const res = await adminFetch<{ sentTo: string }>("/api/admin/email-test", { method: "POST", body: JSON.stringify({}) });
+    setEmailTest(res.success ? `Test email sent to ${res.data.sentTo}. Check the inbox (and spam).` : `Problem: ${res.error}`);
+  };
   const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState("");
 
@@ -255,6 +261,13 @@ export default function AdminSettingsPage() {
           {saving ? "Saving…" : "Save Settings"}
         </button>
       </form>
+
+      <section className="rounded-xl border border-champagne/40 bg-white p-6 space-y-3">
+        <h2 className="font-display text-lg text-midnight">Email delivery check</h2>
+        <p className="text-sm text-midnight/60">Sends a test email and shows the exact error if guide emails or lead notifications cannot be sent.</p>
+        <button type="button" onClick={runEmailTest} className="px-5 py-2 rounded-lg border border-copper text-copper font-semibold hover:bg-copper/10">Send test email</button>
+        {emailTest && <p className="text-sm text-midnight/80">{emailTest}</p>}
+      </section>
     </div>
   );
 }

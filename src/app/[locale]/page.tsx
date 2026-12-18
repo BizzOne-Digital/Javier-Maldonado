@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
-import { getPublishedTestimonials } from "@/lib/data";
+import { getPublishedTestimonials, getCampaignGuide } from "@/lib/data";
 import { resolveTestimonials } from "@/lib/testimonials-data";
 import { HeroSection } from "@/components/home/HeroSection";
 import { TrustStrip } from "@/components/home/TrustStrip";
@@ -44,13 +44,15 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     await getPublishedTestimonials(),
     locale === "en" ? "en" : "es"
   );
+  const guide = await getCampaignGuide();
+  const guideTitle = guide ? (locale === "en" ? guide.en : guide.es) : undefined;
   return (
     <>
       <HeroSection />
       <TrustStrip />
       <ObjectionsSection />
       <MethodSection />
-      <GuideBox />
+      <GuideBox guideTitle={guideTitle} />
       <CalculatorPreview />
       <HomeWorthCard />
       <AreasMap />
